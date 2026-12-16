@@ -1,0 +1,902 @@
+---
+marp: true
+theme: default
+paginate: true
+backgroundColor: #f8fafc
+color: #1e293b
+style: |
+  @keyframes pulseBtn {
+    0% { transform: scale(1); box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3); }
+    50% { transform: scale(1.03); box-shadow: 0 6px 18px rgba(251, 191, 36, 0.55); }
+    100% { transform: scale(1); box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3); }
+  }
+  @keyframes floatSlow {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+  }
+  section {
+    font-family: 'Sarabun', 'Prompt', sans-serif;
+    padding: 38px 55px;
+    line-height: 1.45;
+  }
+  h1 {
+    color: #0f172a;
+    border-bottom: 4px solid #1d4ed8;
+    padding-bottom: 10px;
+    font-size: 1.85em;
+  }
+  h2 {
+    color: #1d4ed8;
+    font-size: 1.38em;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  h3 {
+    color: #1e293b;
+    font-size: 1.1em;
+    margin-top: 0;
+  }
+  ul, li {
+    font-size: 0.91em;
+    margin-bottom: 8px;
+  }
+  a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  a:hover {
+    text-decoration: underline;
+    color: #1e3a8a;
+  }
+  .lead {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 65%, #1d4ed8 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+  }
+  .lead h1 {
+    color: #ffffff;
+    border-bottom: 4px solid #fbbf24;
+    font-size: 2.15em;
+    z-index: 2;
+  }
+  .lead p {
+    color: #e2e8f0;
+    font-size: 1.15em;
+    z-index: 2;
+  }
+  .bg-decor {
+    position: absolute;
+    right: -30px;
+    bottom: -30px;
+    opacity: 0.12;
+    z-index: 1;
+    animation: floatSlow 6s ease-in-out infinite;
+  }
+  .btn-start {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 28px;
+    background-color: #fbbf24;
+    color: #0f172a !important;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.05em;
+    width: fit-content;
+    z-index: 2;
+    animation: pulseBtn 2.5s infinite;
+    transition: all 0.25s ease;
+  }
+  .btn-start:hover {
+    background-color: #f59e0b;
+    text-decoration: none;
+    transform: translateY(-2px);
+  }
+  .section-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(to right, #eff6ff 0%, #ffffff 100%);
+    border-left: 16px solid #1d4ed8;
+    position: relative;
+    overflow: hidden;
+  }
+  .section-badge {
+    background: #1d4ed8;
+    color: #ffffff;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: bold;
+    width: fit-content;
+    margin-bottom: 10px;
+  }
+  .columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .columns-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  /* สไตล์หน้าคณะผู้จัดทำ */
+  .author-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 15px;
+  }
+  .author-card {
+    background: #ffffff;
+    padding: 26px 20px;
+    border-radius: 14px;
+    border-top: 6px solid #1d4ed8;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .author-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(29, 78, 216, 0.15);
+  }
+  .avatar-frame {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    border: 4px solid #1d4ed8;
+    padding: 4px;
+    background: #eff6ff;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 10px rgba(29, 78, 216, 0.15);
+  }
+  .avatar-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+  }
+  .author-name {
+    font-size: 1.18em;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+  }
+  .author-id {
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-weight: 700;
+    font-size: 0.9em;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+  }
+  .author-dept {
+    font-size: 0.85em;
+    color: #475569;
+    line-height: 1.4;
+  }
+  /* สารบัญแบบ 3 คอลัมน์ x 2 แถว */
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 14px;
+    margin-top: 6px;
+  }
+  .toc-card {
+    background: #ffffff;
+    padding: 9px 13px;
+    border-radius: 8px;
+    border-top: 4px solid #1d4ed8;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .toc-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(29, 78, 216, 0.14);
+    border-top-color: #fbbf24;
+  }
+  .toc-main {
+    display: block;
+    color: #0f172a !important;
+    font-size: 0.83em;
+    font-weight: 700;
+    padding-bottom: 4px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid #e2e8f0;
+    line-height: 1.25;
+  }
+  .toc-main:hover {
+    color: #1d4ed8 !important;
+  }
+  .toc-sub {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .toc-sub a {
+    font-size: 0.69em;
+    font-weight: 500;
+    color: #475569;
+    line-height: 1.28;
+    transition: padding-left 0.15s ease, color 0.15s ease;
+  }
+  .toc-sub a:hover {
+    color: #1d4ed8;
+    padding-left: 4px;
+  }
+  /* กล่องเนื้อหาและอนิเมชัน Hover */
+  .box {
+    background: #ffffff;
+    padding: 16px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    border-top: 4px solid #2563eb;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+  }
+  .box-alert {
+    border-top-color: #dc2626;
+  }
+  .box-success {
+    border-top-color: #059669;
+  }
+  .icon-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .diagram-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+  }
+  .nav-toc {
+    position: absolute;
+    top: 22px;
+    right: 40px;
+    background: #e2e8f0;
+    color: #334155 !important;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.72em;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    z-index: 10;
+  }
+  .nav-toc:hover {
+    background: #1d4ed8;
+    color: #ffffff !important;
+    text-decoration: none;
+    transform: scale(1.05);
+  }
+  footer {
+    color: #64748b;
+    font-size: 0.75em;
+  }
+---
+
+<!-- _class: lead -->
+<!-- _paginate: false -->
+
+<svg class="bg-decor" width="380" height="380" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.2">
+  <path d="M3 21h18M4 18h16M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2L2 8h20L12 2z"/>
+  <circle cx="12" cy="5.5" r="1"/>
+</svg>
+
+# สถาบันการเมืองส่วนกลางกับการเมืองการปกครองไทย
+
+การวิเคราะห์โครงสร้าง สภาพปัญหา สาเหตุ ผลกระทบ และแนวทางปฏิรูปในบริบทการเมืองร่วมสมัย
+
+<a href="#2" class="btn-start">เริ่มต้นนำเสนอ • คณะผู้จัดทำ ➜</a>
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## คณะผู้จัดทำ
+
+<div class="author-grid">
+
+<div class="author-card">
+  <div class="avatar-frame">
+    <img src="./images/adisak.jpg" alt="นายอดิศักดิ์ มารัตน์">
+  </div>
+  <div class="author-name">นายอดิศักดิ์ มารัตน์</div>
+  <div class="author-id">รหัสนักศึกษา 6710730432007</div>
+  <div class="author-dept">สาขาวิชารัฐศาสตร์ ชั้นปีที่ 3<br>มหาวิทยาลัยมหามกุฏราชวิทยาลัย วิทยาเขตร้อยเอ็ด</div>
+</div>
+
+<div class="author-card">
+  <div class="avatar-frame">
+    <img src="./images/kidsada.jpg" alt="นายกฤษฎา ทานะเวช">
+  </div>
+  <div class="author-name">นายกฤษฎา ทานะเวช</div>
+  <div class="author-id">รหัสนักศึกษา 6710730432116</div>
+  <div class="author-dept">สาขาวิชารัฐศาสตร์ ชั้นปีที่ 3<br>มหาวิทยาลัยมหามกุฏราชวิทยาลัย วิทยาเขตร้อยเอ็ด</div>
+</div>
+
+</div>
+
+---
+
+<a href="#2" class="nav-toc">👤 ผู้จัดทำ</a>
+
+## สารบัญหัวข้อการนำเสนอ (คลิกเพื่อไปยังหัวข้อ)
+
+<div class="toc-grid">
+
+<div class="toc-card">
+  <a href="#4" class="toc-main">บทนำ: ความหมายและบทบาท</a>
+  <div class="toc-sub">
+    <a href="#5">• 1.1 ความหมายและขอบเขต</a>
+    <a href="#6">• 1.2 หน้าที่เชิงโครงสร้าง</a>
+    <a href="#7">• 1.3 ความเชื่อมโยงกับประชาธิปไตยไทย</a>
+  </div>
+</div>
+
+<div class="toc-card">
+  <a href="#8" class="toc-main">ส่วนที่ 1: สภาพปัญหาและความเป็นมา</a>
+  <div class="toc-sub">
+    <a href="#9">• 2.1 วิวัฒนาการในบริบทการเมืองไทย</a>
+    <a href="#10">• 2.2 ปัญหาสถาบันนิติบัญญัติและพรรคการเมือง</a>
+    <a href="#11">• 2.3 ปัญหาสถาบันบริหารส่วนกลาง</a>
+    <a href="#12">• 2.4 ปัญหาดุลอำนาจและสถาบันอื่น</a>
+    <a href="#13">• 2.5 ความสำคัญของปัญหาต่อการเมืองร่วมสมัย</a>
+  </div>
+</div>
+
+<div class="toc-card">
+  <a href="#14" class="toc-main">ส่วนที่ 2: สาเหตุของปัญหา (ทฤษฎีรัฐศาสตร์)</a>
+  <div class="toc-sub">
+    <a href="#15">• 3.1 การออกแบบสถาบันและกติการัฐธรรมนูญ</a>
+    <a href="#16">• 3.2 การกระจุกตัวของอำนาจและระบบอุปถัมภ์</a>
+    <a href="#17">• 3.3 ความอ่อนแอของระบบพรรคการเมือง</a>
+    <a href="#18">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
+  </div>
+</div>
+
+<div class="toc-card">
+  <a href="#19" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
+  <div class="toc-sub">
+    <a href="#20">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
+    <a href="#21">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
+    <a href="#22">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
+  </div>
+</div>
+
+<div class="toc-card">
+  <a href="#23" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
+  <div class="toc-sub">
+    <a href="#24">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
+    <a href="#25">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
+    <a href="#26">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
+    <a href="#27">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
+  </div>
+</div>
+
+<div class="toc-card">
+  <a href="#28" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
+  <div class="toc-sub">
+    <a href="#29">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
+    <a href="#30">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
+  </div>
+</div>
+
+</div>
+
+---
+
+<!-- _class: section-title -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<div class="section-badge">INTRODUCTION</div>
+
+# บทนำ
+## ความหมายและบทบาทของสถาบันการเมืองส่วนกลางในระบอบประชาธิปไตย
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 1.1 ความหมายและขอบเขตของสถาบันการเมืองส่วนกลาง
+
+<div class="columns">
+<div>
+
+* **นิยาม:** โครงสร้างและกลไกทางการเมืองระดับชาติที่ทำหน้าที่จัดสรรอำนาจรัฐ ออกกฎหมาย กำหนดนโยบายสาธารณะ และตรวจสอบการใช้อำนาจในภาพรวมของประเทศ
+* **พลวัตในบริบทไทย:** ไม่ได้ทำงานแยกขาดจากกัน แต่ดำรงอยู่ภายใต้ความสัมพันธ์เชิงอำนาจที่ซับซ้อน ทั้งกติกาตามรัฐธรรมนูญ เครือข่ายการเมือง และกลไกรัฐประจำ
+
+</div>
+<div class="diagram-wrap">
+
+<svg width="100%" height="230" viewBox="0 0 360 230">
+  <rect x="95" y="10" width="170" height="42" rx="8" fill="#1d4ed8"/>
+  <text x="180" y="36" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">สถาบันการเมืองส่วนกลาง</text>
+  
+  <line x1="180" y1="52" x2="180" y2="75" stroke="#64748b" stroke-width="2"/>
+  <line x1="55" y1="75" x2="305" y2="75" stroke="#64748b" stroke-width="2"/>
+  <line x1="55" y1="75" x2="55" y2="95" stroke="#64748b" stroke-width="2"/>
+  <line x1="180" y1="75" x2="180" y2="95" stroke="#64748b" stroke-width="2"/>
+  <line x1="305" y1="75" x2="305" y2="95" stroke="#64748b" stroke-width="2"/>
+
+  <rect x="10" y="95" width="90" height="55" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="55" y="118" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">ฝ่ายนิติบัญญัติ</text>
+  <text x="55" y="136" fill="#475569" font-size="10" text-anchor="middle">(รัฐสภา)</text>
+
+  <rect x="135" y="95" width="90" height="55" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="180" y="118" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">ฝ่ายบริหาร</text>
+  <text x="180" y="136" fill="#475569" font-size="10" text-anchor="middle">(ครม. / ราชการ)</text>
+
+  <rect x="260" y="95" width="90" height="55" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="305" y="118" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">ฝ่ายตุลาการ</text>
+  <text x="305" y="136" fill="#475569" font-size="10" text-anchor="middle">(ศาล / องค์กรอิสระ)</text>
+
+  <rect x="35" y="170" width="290" height="45" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="180" y="190" fill="#92400e" font-size="11" font-weight="bold" text-anchor="middle">ทำงานร่วมกันภายใต้บริบทอำนาจจริง</text>
+  <text x="180" y="205" fill="#92400e" font-size="10" text-anchor="middle">กติการัฐธรรมนูญ • เครือข่ายการเมือง • กลไกรัฐประจำ</text>
+</svg>
+
+</div>
+</div>
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 1.2 หน้าที่เชิงโครงสร้างของสถาบันการเมืองส่วนกลาง
+
+เชื่อมโยงความต้องการของประชาชนเข้าสู่ระบบการตัดสินใจของรัฐ ผ่าน 3 กลไกหลัก:
+
+<div class="columns-3" style="margin-top: 15px;">
+<div class="box">
+  <div class="icon-header">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+    </svg>
+    <h3>1. เป็นตัวแทน</h3>
+  </div>
+  <p style="font-size: 0.85em; margin: 0;">พรรคการเมืองและสมาชิกรัฐสภา รับฟัง ปรับรวม และสะท้อนความต้องการของประชาชนเข้าสู่เวทีระดับชาติ</p>
+</div>
+
+<div class="box">
+  <div class="icon-header">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+    </svg>
+    <h3>2. ออกกฎหมาย</h3>
+  </div>
+  <p style="font-size: 0.85em; margin: 0;">รัฐสภาและ ครม. แปรเจตจำนงทางสังคมเป็นกฎหมาย งบประมาณแผ่นดิน และนโยบายที่ปฏิบัติได้จริง</p>
+</div>
+
+<div class="box">
+  <div class="icon-header">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+    </svg>
+    <h3>3. ตรวจสอบถ่วงดุล</h3>
+  </div>
+  <p style="font-size: 0.85em; margin: 0;">ป้องกันการใช้อำนาจมิชอบ และระงับข้อพิพาทอย่างสันติ ทำให้ระบบการเมืองรักษาเสถียรภาพได้โดยไม่ต้องพึ่งทางลัดนอกระบบ</p>
+</div>
+</div>
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 1.3 ความเชื่อมโยงกับวิถีชีวิตและการพัฒนาประชาธิปไตยไทย
+
+* **ผลกระทบโดยตรงต่อประชาชน:** ทุกนโยบายที่เกี่ยวกับเศรษฐกิจปากท้อง การจัดสรรงบประมาณ กฎหมายสิทธิเสรีภาพ และการบริหารราชการแผ่นดิน ล้วนผ่านการตัดสินใจจากศูนย์กลาง
+* **วิกฤตศรัทธาและความเปราะบาง:**
+  * หากสถาบันส่วนกลางขาดความชอบธรรม ประชาชนจะรู้สึกว่าเสียงของตนไม่ถูกแปลงเป็นนโยบายจริง
+  * เกิดมุมมองว่าการเมืองเป็นเรื่องไกลตัวหรือเป็น "เกมของชนชั้นนำ"
+  * กลายเป็นจุดเริ่มต้นของความเปราะบางทางการเมืองและอุปสรรคต่อการพัฒนาประชาธิปไตยระยะยาว
+
+---
+
+<!-- _class: section-title -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<div class="section-badge">PART 1 • PROBLEM STATEMENT</div>
+
+# ส่วนที่ 1
+## สภาพปัญหา / ความเป็นมาและความสำคัญของปัญหา
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 2.1 ความเป็นมาและวิวัฒนาการในบริบทการเมืองไทย
+
+* **การเปลี่ยนผ่านที่ไม่ต่อเนื่อง:** มักถูกแทรกแซงด้วยความขัดแย้งเชิงโครงสร้างและการเปลี่ยนกติกาตามรัฐธรรมนูญบ่อยครั้ง (เช่น รัฐธรรมนูญ พ.ศ. 2540 และ พ.ศ. 2560)
+* **ความเหลื่อมล้ำเชิงอำนาจ:** ระหว่างสถาบันที่มาจากการเลือกตั้ง กับกลไกที่ไม่ได้ยึดโยงกับประชาชนโดยตรง รวมถึงอิทธิพลของเครือข่ายอำนาจเก่าและระบบราชการ
+* **บริบทหลังการเลือกตั้งปี 2569:**
+  * รัฐบาลผสมเกิดจากการรวมตัวของพรรคการเมืองหลายขั้ว เครือข่ายอิทธิพลระดับพื้นที่ และกลไกรัฐราชการ
+  * แม้มีเสียงสนับสนุนเพียงพอในการจัดตั้งรัฐบาล แต่เกิดข้อถกเถียงเรื่องความยึดโยงกับเจตนารมณ์ของผู้มีสิทธิเลือกตั้งและเสถียรภาพนโยบายระยะยาว
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 2.2 สภาพปัญหาของสถาบันนิติบัญญัติและระบบพรรคการเมือง
+
+รัฐสภาและพรรคการเมืองเผชิญความท้าทายด้านความน่าเชื่อถือและประสิทธิภาพใน 3 ประเด็นหลัก:
+
+* **พึ่งพาเครือข่ายอิทธิพลมากกว่านโยบาย:** พรรคจำนวนไม่น้อยพึ่งพา "บ้านใหญ่" และการต่อรองผลประโยชน์ มากกว่าการสร้างอุดมการณ์และนโยบายระยะยาวที่ยึดโยงกับฐานสมาชิก
+* **ข้อจำกัดในการตรวจสอบฝ่ายบริหาร:** กลไกการอภิปรายไม่ไว้วางใจและการทำงานของกรรมาธิการ มักถูกท้าทายด้วยสมการเสียงข้างมากในสภาและการเผชิญหน้าทางการเมืองที่รุนแรง
+* **ข้อกังขาต่อความชอบธรรม:** คดีความและข้อกล่าวหาที่เกี่ยวข้องกับกระบวนการได้มาซึ่งสมาชิกวุฒิสภา (สว.) และความสัมพันธ์ระหว่างเครือข่ายการเมืองกับองค์กรต่างๆ บั่นทอนภาพลักษณ์สถาบันนิติบัญญัติ
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 2.3 สภาพปัญหาของสถาบันบริหารส่วนกลาง
+
+* **บริบทรัฐบาลอนุทิน (หลังการเลือกตั้งปี 2569):**
+  * แม้รวมเสียงพรรคร่วมได้เพียงพอในสภา แต่ถูกวิพากษ์วิจารณ์จากฝ่ายค้านและภาคประชาสังคมเรื่องความโปร่งใส ผลประโยชน์ทับซ้อน ประสิทธิภาพการจัดการปัญหาทุนเทาและการทุจริต
+  * เผชิญการตรวจสอบผ่านการยื่นญัตติอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคลหลายตำแหน่ง
+* **ข้อจำกัดเชิงโครงสร้างของรัฐบาลผสมหลายพรรค (Multi-party Coalition):**
+  * การตัดสินใจเชิงนโยบายต้องอาศัยการประนีประนอมและจัดสรรโควตาความรับผิดชอบระหว่างพรรคร่วมที่มีฐานเสียงต่างกัน
+  * การปฏิรูปเชิงโครงสร้างทำได้ช้า ขาดเอกภาพระยะยาว ต้องรักษาสมดุลระหว่างเสถียรภาพทางการเมืองกับผลงานที่สร้างความเชื่อมั่น
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 2.4 ปัญหาดุลอำนาจและบทบาทของสถาบันอื่นในโครงสร้างส่วนกลาง
+
+<div class="columns">
+<div>
+
+* **บทบาทชี้ขาดของกลไกที่ไม่ได้มาจากการเลือกตั้ง:** กลไกรัฐราชการ ศาล และองค์กรตามรัฐธรรมนูญ เข้ามามีส่วนเกี่ยวข้องกับพลวัตทางการเมืองอย่างสูง
+  * การวินิจฉัยคดีทางการเมือง
+  * การตรวจสอบคุณสมบัติหรือการพ้นจากตำแหน่ง
+  * ข้อถกเถียงเรื่องความเป็นกลางขององค์กรกำกับดูแล
+* **ผลลัพธ์:** เกิดความตึงเครียดเชิงสถาบัน ทำให้การแก้ปัญหาผ่านกติกาปกติทำได้ยากขึ้น
+
+</div>
+<div class="diagram-wrap">
+
+<svg width="100%" height="220" viewBox="0 0 340 220">
+  <text x="170" y="22" fill="#0f172a" font-size="13" font-weight="bold" text-anchor="middle">ภาวะไม่สมดุลของอำนาจเชิงสถาบัน</text>
+  
+  <polygon points="170,185 150,208 190,208" fill="#334155"/>
+  <line x1="170" y1="60" x2="170" y2="185" stroke="#334155" stroke-width="4"/>
+  
+  <line x1="50" y1="115" x2="290" y2="75" stroke="#1d4ed8" stroke-width="4"/>
+  
+  <rect x="15" y="125" width="120" height="45" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="75" y="145" fill="#1e3a8a" font-size="11" font-weight="bold" text-anchor="middle">สถาบันจากการเลือกตั้ง</text>
+  <text x="75" y="160" fill="#1e40af" font-size="9.5" text-anchor="middle">(รัฐสภา / คณะรัฐมนตรี)</text>
+
+  <rect x="205" y="35" width="125" height="45" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="267" y="55" fill="#991b1b" font-size="11" font-weight="bold" text-anchor="middle">กลไกไม่ได้มาจากการเลือกตั้ง</text>
+  <text x="267" y="70" fill="#b91c1c" font-size="9.5" text-anchor="middle">(ราชการ / ศาล / องค์กรอิสระ)</text>
+</svg>
+
+</div>
+</div>
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 2.5 ความสำคัญของปัญหาต่อการเมืองไทยร่วมสมัย
+
+* **กระทบคุณภาพชีวิตโดยตรง:** ไม่ใช่แค่เรื่องการแย่งชิงอำนาจในหมู่ชนชั้นนำ แต่กำหนดทิศทางเศรษฐกิจและสวัสดิการของประชาชนเมื่อสถาบันหลักเผชิญข้อกล่าวหาเรื่องการทุจริตและความไม่โปร่งใส
+* **ความเสี่ยงของวังวนความขัดแย้ง:** หากวิกฤตศรัทธาขยายวงกว้างโดยไม่มีการปฏิรูปเชิงสถาบันที่สร้างความเชื่อมั่นได้จริง ประชาธิปไตยไทยอาจติดอยู่ในวังวนการต่อรองผลประโยชน์และการขาดความต่อเนื่องทางนโยบาย
+
+---
+
+<!-- _class: section-title -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<div class="section-badge">PART 2 • THEORETICAL ANALYSIS</div>
+
+# ส่วนที่ 2
+## สาเหตุของปัญหา (วิเคราะห์ตามแนวคิดทฤษฎีทางรัฐศาสตร์)
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 3.1 การออกแบบสถาบันและกติการัฐธรรมนูญ
+
+* **กรอบทฤษฎี:** ทฤษฎีสถาบันนิยมใหม่ (New Institutionalism) และ แนวคิดรัฐธรรมนูญนิยม (Constitutionalism) — กติกาเป็นตัวกำหนดแรงจูงใจ พฤติกรรม และสมดุลอำนาจของผู้เล่น
+* **การออกแบบกติกาในไทย:**
+  * รัฐธรรมนูญเปลี่ยนบ่อยครั้ง เน้นควบคุมดุลอำนาจมากกว่าสร้างความยึดโยงกับประชาชน
+  * กติกาเอื้อให้เกิดรัฐบาลผสมขนาดใหญ่ เสียงข้างมากในสภาจึงถูกใช้พยุงเสถียรภาพ ครม. มากกว่าการตรวจสอบอย่างเข้มข้น
+* **กรณีศึกษาปี 2569:** พลวัตของรัฐบาลอนุทินที่เกิดจากการรวมตัวหลายพรรค และศึกอภิปรายไม่ไว้วางใจในเดือนธันวาคม 2569 สะท้อนว่าสมการเสียงในสภามีผลโดยตรงต่อการจัดการความขัดแย้ง
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 3.2 การกระจุกตัวของอำนาจ อิทธิพลระบบราชการ และกลุ่มผลประโยชน์
+
+* **กรอบทฤษฎี:** แนวคิดอามาตยาธิปไตย (Bureaucratic Polity) และ ระบบอุปถัมภ์ (Clientelism)
+* **รากฐานอำนาจแบบรวมศูนย์:** กลไกบริหารราชการส่วนกลาง เครือข่ายบ้านใหญ่ และกลุ่มทุน มีฐานอำนาจฝังรากลึกทั้งทรัพยากรและอิทธิพลต่อการแต่งตั้งหรือตัดสินใจเชิงนโยบาย
+* **ความเสี่ยงต่อผลประโยชน์ทับซ้อน:** เมื่อสถาบันจากการเลือกตั้งต้องพึ่งพาเครือข่ายเหล่านี้เพื่อความมั่นคงทางการเมือง การตัดสินใจจึงเสี่ยงต่อการแทรกแซง ข้อกังขาเรื่องความโปร่งใส การจัดสรรตำแหน่ง และข้อกล่าวหาทุจริตในสภา
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 3.3 ความอ่อนแอของระบบพรรคการเมืองและการเจรจาต่อรอง
+
+* **ลักษณะ "พรรคเฉพาะกิจ":** พรรคการเมืองจำนวนมากเป็นการรวมกลุ่มของนักการเมืองและบ้านใหญ่เพื่อแสวงหาอำนาจรัฐและตำแหน่งบริหาร มากกว่าการเป็นสถาบันที่มีอุดมการณ์และนโยบายต่อเนื่อง
+* **การเมืองแบบต่อรองโควตา:**
+  * การตั้งรัฐบาลและรักษาเสถียรภาพอาศัยการต่อรองตำแหน่งและผลประโยชน์เป็นหลัก
+  * การย้ายขั้วหรือปรับเปลี่ยนพันธมิตรทางการเมืองทั้งฟากรัฐบาลและฝ่ายค้านในช่วงปี 2569 ทำให้การเมืองส่วนกลางลื่นไหลสูงแต่ขาดความมั่นคงเชิงหลักการ นโยบายสาธารณะจึงต้องประนีประนอมกับกลุ่มผลประโยชน์เสมอ
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 3.4 วัฒนธรรมทางการเมืองและความขัดแย้งเชิงอุดมการณ์
+
+<div class="columns">
+<div>
+
+* **กรอบทฤษฎี:** วัฒนธรรมทางการเมือง (Political Culture)
+* **ค่านิยมที่ปะทะกัน:** วัฒนธรรมไพร่ฟ้าและความคาดหวังต่อผู้อุปถัมภ์ ปะทะกับความตื่นตัวทางสิทธิเสรีภาพและข้อเรียกร้องความโปร่งใส
+* **การเมืองแบบ "แพ้คัดออก" (Zero-Sum Game):** สถาบันส่วนกลางถูกดึงเป็นสมรภูมิความขัดแย้ง แทนที่จะเป็นพื้นที่กลางแก้ปัญหาสังคม
+
+</div>
+<div class="diagram-wrap">
+
+<svg width="100%" height="225" viewBox="0 0 340 225">
+  <text x="170" y="18" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">วงจรความเปราะบางของสถาบันการเมือง</text>
+  
+  <rect x="95" y="30" width="150" height="36" rx="18" fill="#1d4ed8"/>
+  <text x="170" y="52" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">1. กติกาเอื้อรัฐบาลผสม</text>
+
+  <path d="M 245 48 Q 300 48 300 95" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <rect x="200" y="95" width="135" height="36" rx="18" fill="#2563eb"/>
+  <text x="267" y="117" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">2. ต่อรองโควตา/บ้านใหญ่</text>
+
+  <path d="M 267 131 Q 267 180 235 180" fill="none" stroke="#64748b" stroke-width="2"/>
+
+  <rect x="95" y="165" width="150" height="36" rx="18" fill="#dc2626"/>
+  <text x="170" y="187" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">3. นโยบายชะงัก/ทุจริต</text>
+
+  <path d="M 95 183 Q 40 183 40 131" fill="none" stroke="#64748b" stroke-width="2"/>
+
+  <rect x="5" y="95" width="135" height="36" rx="18" fill="#d97706"/>
+  <text x="72" y="117" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">4. วิกฤตศรัทธาประชาชน</text>
+
+  <path d="M 72 95 Q 72 48 95 48" fill="none" stroke="#64748b" stroke-width="2"/>
+</svg>
+
+</div>
+</div>
+
+---
+
+<!-- _class: section-title -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<div class="section-badge">PART 3 • IMPACTS</div>
+
+# ส่วนที่ 3
+## ผลกระทบของปัญหา
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิตของประชาชน
+
+* **นโยบายปากท้องล่าช้าและขาดความต่อเนื่อง:** รัฐบาลและสภาใช้เวลาและทรัพยากรไปกับการรักษาเสถียรภาพ ต่อรองโควตา และรับมือศึกอภิปรายไม่ไว้วางใจ ทำให้การแก้ปัญหาค่าครองชีพ หนี้ครัวเรือน ราคาสินค้าเกษตร สาธารณสุข และสวัสดิการหยุดชะงัก
+* **ปัญหาการรวมศูนย์อำนาจ:** การตัดสินใจจากส่วนกลางทำให้การแก้ปัญหาเฉพาะพื้นที่ในต่างจังหวัดไม่ทันท่วงที ประชาชนผู้เสียภาษีรู้สึกว่าความเดือดร้อนของตนกลายเป็นรองจากเกมอำนาจทางการเมือง
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 4.2 ผลกระทบต่อประสิทธิภาพและความน่าเชื่อถือของกลไกรัฐ
+
+ความไม่แน่นอนเชิงนโยบาย (Policy Uncertainty) ก่อให้เกิดผลกระทบ 3 ด้าน:
+
+<div class="columns-3" style="margin-top: 15px;">
+<div class="box box-alert">
+  <div class="icon-header">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2">
+      <polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/>
+    </svg>
+    <h3>ชะลอการลงทุน</h3>
+  </div>
+  <p style="font-size: 0.84em; margin: 0;">ภาคธุรกิจและนักลงทุนชะลอการลงทุนระยะยาว เมื่อเห็นสัญญาณความเปราะบางของรัฐบาลและข้อกล่าวหาความโปร่งใส</p>
+</div>
+
+<div class="box box-alert">
+  <div class="icon-header">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2">
+      <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+    </svg>
+    <h3>ราชการตั้งรับ</h3>
+  </div>
+  <p style="font-size: 0.84em; margin: 0;">ข้าราชการและผู้บริหารหน่วยงานตกอยู่ในภาวะชะลอการตัดสินใจ ทำงานแบบตั้งรับเพื่อรอดูความชัดเจนทางการเมือง</p>
+</div>
+
+<div class="box box-alert">
+  <div class="icon-header">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2">
+      <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+    </svg>
+    <h3>กฎหมายอ่อนแอ</h3>
+  </div>
+  <p style="font-size: 0.84em; margin: 0;">การปราบปรามทุจริต เครือข่ายทุนเทา และอาชญากรรมทางเศรษฐกิจขาดความเด็ดขาด บั่นทอนความน่าเชื่อถือของรัฐ</p>
+</div>
+</div>
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตยและเสถียรภาพระยะยาว
+
+* **วิกฤตศรัทธาทางการเมือง (Crisis of Legitimacy):** ประชาชนเห็นซ้ำๆ ว่าการเลือกตั้งและการตั้งรัฐบาลยังวนเวียนอยู่กับเครือข่ายอุปถัมภ์และการต่อรองผลประโยชน์
+* **ความเสี่ยงต่อระบอบประชาธิปไตย:**
+  * เกิดความรู้สึกสิ้นหวัง เบื่อหน่าย และการแบ่งขั้วทางความคิดอย่างรุนแรง
+  * เปิดช่องให้เกิดกระแสเรียกร้อง "ทางลัดนอกระบบประชาธิปไตย" ซ้ำเติมวงจรความเปราะบาง ทำให้ประชาธิปไตยไม่สามารถลงหลักปักฐานได้อย่างยั่งยืน
+
+---
+
+<!-- _class: section-title -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<div class="section-badge">PART 4 • SOLUTIONS & REFORMS</div>
+
+# ส่วนที่ 4
+## แนวทางแก้ไขปัญหา
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 5.1 การปฏิรูปกติกาและโครงสร้างความสัมพันธ์ระหว่างสถาบัน
+
+* **จัดวางกรอบอำนาจให้สมดุล:** ปรับปรุงรัฐธรรมนูญและกฎหมายประกอบให้แบ่งขอบเขตอำนาจหน้าที่ระหว่างฝ่ายนิติบัญญัติ บริหาร ตุลาการ และองค์กรตรวจสอบอย่างชัดเจนและโปร่งใส
+* **ป้องกันการใช้สถาบันเป็นเครื่องมือทางการเมือง:** ลดเงื่อนไขที่ทำให้สถาบันที่ไม่ได้มาจากการเลือกตั้งมีอำนาจเหนือเจตจำนงของประชาชนโดยปราศจากความรับผิดรับชอบที่ตรวจสอบได้ (Accountability)
+* **สร้างความมั่นคงของกติกา:** กติกาที่ชัดเจนและเป็นธรรมจะช่วยลดความผันผวนของระบบการเมืองและสร้างความเชื่อมั่นให้ทุกภาคส่วน
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 5.2 การเสริมสร้างความเข้มแข็งให้รัฐสภา ครม. และพรรคการเมือง
+
+ยกระดับทั้ง "โครงสร้างสถาบัน" และ "ตัวแสดงทางการเมือง" ควบคู่กัน:
+
+* **พัฒนาพรรคการเมืองสู่ความเป็นสถาบัน:** ขยายฐานสมาชิก มีระบบคัดสรรผู้สมัครที่เป็นธรรมและเปิดเผย ลดการพึ่งพาเครือข่ายอุปถัมภ์ กลุ่มทุน และบ้านใหญ่
+* **ยกระดับกลไกการตรวจสอบของรัฐสภา:** เสริมศักยภาพกรรมาธิการและการตรวจสอบฝ่ายบริหารให้ยึดฐานข้อมูล ข้อเท็จจริง และประโยชน์สาธารณะ มากกว่าการต่อรองผลประโยชน์
+* **ยึดหลักธรรมาภิบาลในคณะรัฐมนตรี:** บริหารงานด้วยความซื่อสัตย์สุจริต โปร่งใส และรักษาความต่อเนื่องเชิงนโยบายเพื่อประโยชน์ของประชาชน
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 5.3 การสร้างสมดุลการตรวจสอบและเปิดพื้นที่การมีส่วนร่วม
+
+* **กลไกตรวจสอบที่เป็นอิสระและยึดหลักนิติธรรม:** การตรวจสอบการใช้อำนาจรัฐจะมีความชอบธรรมสูงเมื่อองค์กรตรวจสอบมีความเป็นอิสระ โปร่งใส และไม่เลือกปฏิบัติ
+* **การเปิดเผยข้อมูลภาครัฐ (Open Government):** เปิดช่องทางให้ประชาชนและภาคประชาสังคมเข้าถึงข้อมูลข่าวสาร ตรวจสอบนโยบาย และรับฟังความคิดเห็นก่อนตรากฎหมายหรือดำเนินโครงการสำคัญ เพื่อลดช่องว่างและป้องกันการทุจริตเชิงนโยบาย
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 5.4 การส่งเสริมวัฒนธรรมประชาธิปไตยและหลักนิติธรรม
+
+* **สร้างพลเมืองที่ตื่นรู้:** ส่งเสริมการเรียนรู้ทางการเมืองและวัฒนธรรมประชาธิปไตยระยะยาวในระบบการศึกษา สื่อสาธารณะ และวิถีชีวิต เพื่อให้ประชาชนตระหนักในสิทธิ หน้าที่ และอำนาจอธิปไตยของตน
+* **จิตสำนึกสาธารณะของผู้ใช้อำนาจ:** ผู้ดำรงตำแหน่งทางการเมืองและเจ้าหน้าที่รัฐต้องยึดมั่นในหลักนิติธรรม มองการเมืองเป็นการแข่งขันทางนโยบายภายใต้กติกาเพื่อส่วนรวม มากกว่าการยึดครองอำนาจ
+
+---
+
+<!-- _class: section-title -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<div class="section-badge">CONCLUSION</div>
+
+# บทสรุป
+## อนาคตของสถาบันการเมืองส่วนกลางในการเมืองไทยร่วมสมัย
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์
+
+* **ความเปราะบางเชิงโครงสร้าง:** เกิดจากความสัมพันธ์ที่ซับซ้อนของ 4 ปัจจัยหลัก ได้แก่ การออกแบบกติกาและสถาบัน อิทธิพลระบบราชการและเครือข่ายผลประโยชน์ ความอ่อนแอของพรรคการเมือง และวัฒนธรรมทางการเมืองที่ขัดแย้งสูง
+* **ผลกระทบลูกโซ่:** ส่งผลต่อเนื่องตั้งแต่เศรษฐกิจปากท้องและคุณภาพชีวิตของประชาชน ไปจนถึงประสิทธิภาพของกลไกรัฐและความน่าเชื่อถือของระบอบประชาธิปไตยโดยรวม
+
+---
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+## 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อประชาธิปไตยที่ยั่งยืน
+
+<div class="columns">
+<div class="box box-success">
+  <div class="icon-header">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2">
+      <rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/>
+    </svg>
+    <h3>1. ปฏิรูปกติกาและสถาบันส่วนกลาง</h3>
+  </div>
+  <p style="font-size: 0.85em; margin: 0;">ปรับโครงสร้างอำนาจให้ชัดเจน โปร่งใส สมดุล และยึดโยงกับประชาชน</p>
+</div>
+
+<div class="box box-success">
+  <div class="icon-header">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2">
+      <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+    </svg>
+    <h3>2. เสริมความเข้มแข็งพรรคและสภา</h3>
+  </div>
+  <p style="font-size: 0.85em; margin: 0;">ยกระดับพรรคการเมืองให้มีอุดมการณ์ คู่กับกลไกตรวจสอบที่เป็นอิสระและเป็นธรรม</p>
+</div>
+
+<div class="box box-success">
+  <div class="icon-header">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2">
+      <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+    </svg>
+    <h3>3. กระจายอำนาจและการมีส่วนร่วม</h3>
+  </div>
+  <p style="font-size: 0.85em; margin: 0;">เปิดพื้นที่ให้ประชาชนและภาคประชาสังคมร่วมกำหนดนโยบายและตรวจสอบรัฐ</p>
+</div>
+
+<div class="box box-success">
+  <div class="icon-header">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+    </svg>
+    <h3>4. ปลูกฝังวัฒนธรรมประชาธิปไตย</h3>
+  </div>
+  <p style="font-size: 0.85em; margin: 0;">ส่งเสริมการเคารพกติกา ยอมรับความเห็นต่าง และยึดหลักนิติธรรมอย่างต่อเนื่อง</p>
+</div>
+</div>
+
+---
+
+<!-- _class: lead -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<svg class="bg-decor" width="350" height="350" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.2">
+  <circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/>
+</svg>
+
+# ขอบคุณครับ
+**"เมื่อสถาบันการเมืองส่วนกลางโปร่งใส มีเสถียรภาพ และตรวจสอบได้จริง ประชาธิปไตยไทยจึงจะมั่นคงและตอบสนองต่อชีวิตประชาชนได้อย่างแท้จริง"**
+
+<a href="#1" class="btn-start">↺ กลับไปหน้าแรก</a>
