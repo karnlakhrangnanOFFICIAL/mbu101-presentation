@@ -342,10 +342,13 @@ style: |
   .chapter-image { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
   .chapter-cover .nav-toc { z-index: 5; background: rgba(15, 23, 42, .78); color: #fff !important; border-color: rgba(255,255,255,.35); }
   .chapter-cover .nav-toc:hover { background: #d6a84f; color: #172638 !important; }
-  .debate-case-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .8fr); align-items: center; gap: 22px; }
+  .case-study-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .8fr); align-items: center; gap: 22px; }
   .debate-evidence { margin: 0; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: 0 8px 22px rgba(16,36,58,.1); }
   .debate-evidence img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
   .debate-evidence figcaption { margin-top: 8px; color: var(--muted); font-size: .55em; line-height: 1.4; }
+  .coalition-visual { margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #f1f5f7; box-shadow: 0 8px 22px rgba(16,36,58,.08); }
+  .coalition-visual img { display: block; width: 100%; height: auto; border-radius: 9px; }
+  .coalition-visual figcaption { margin-top: 8px; color: var(--muted); font-size: .55em; line-height: 1.4; }
   .section-badge { background: #e4efed; color: #0f625d; border: 1px solid #c7dfdb; border-radius: 999px; letter-spacing: .06em; font-size: .68em; padding: 6px 15px; }
   .columns, .columns-3 { gap: 16px; }
   .author-grid { gap: 24px; }
@@ -694,11 +697,23 @@ style: |
 
 ## 3.1 การออกแบบสถาบันและกติการัฐธรรมนูญ
 
+<div class="case-study-grid">
+<div>
+
 * **กรอบทฤษฎี:** ทฤษฎีสถาบันนิยมใหม่ (New Institutionalism) และ แนวคิดรัฐธรรมนูญนิยม (Constitutionalism) — กติกาเป็นตัวกำหนดแรงจูงใจ พฤติกรรม และสมดุลอำนาจของผู้เล่น
 * **การออกแบบกติกาในไทย:**
   * รัฐธรรมนูญเปลี่ยนบ่อยครั้ง เน้นควบคุมดุลอำนาจมากกว่าสร้างความยึดโยงกับประชาชน
   * กติกาเอื้อให้เกิดรัฐบาลผสมขนาดใหญ่ เสียงข้างมากในสภาจึงถูกใช้พยุงเสถียรภาพ ครม. มากกว่าการตรวจสอบอย่างเข้มข้น
 * **กรณีศึกษาปี 2569:** พลวัตของรัฐบาลอนุทินที่เกิดจากการรวมตัวหลายพรรค และศึกอภิปรายไม่ไว้วางใจในเดือนธันวาคม 2569 สะท้อนว่าสมการเสียงในสภามีผลโดยตรงต่อการจัดการความขัดแย้ง
+
+</div>
+<figure class="debate-evidence">
+  <a href="https://www.tpchannel.org/program/7348" target="_blank" rel="noopener noreferrer">
+    <img src="/images/no-confidence-session.jpg" alt="ภาพปกถ่ายทอดสดการอภิปรายไม่ไว้วางใจที่รัฐสภา วันที่ 11 ธันวาคม 2569">
+  </a>
+  <figcaption>ภาพปกถ่ายทอดสดการอภิปรายและลงมติ · 11 ธ.ค. 2569 · <a href="https://www.tpchannel.org/program/7348" target="_blank" rel="noopener noreferrer">ที่มา: TPchannel</a></figcaption>
+</figure>
+</div>
 
 ---
 
@@ -716,7 +731,7 @@ style: |
 
 ## 3.3 ความอ่อนแอของระบบพรรคการเมืองและการเจรจาต่อรอง
 
-<div class="debate-case-grid">
+<div class="case-study-grid">
 <div>
 
 * **ลักษณะ "พรรคเฉพาะกิจ":** พรรคการเมืองจำนวนมากเป็นการรวมกลุ่มของนักการเมืองและบ้านใหญ่เพื่อแสวงหาอำนาจรัฐและตำแหน่งบริหาร มากกว่าการเป็นสถาบันที่มีอุดมการณ์และนโยบายต่อเนื่อง
@@ -725,11 +740,9 @@ style: |
   * การย้ายขั้วหรือปรับเปลี่ยนพันธมิตรทางการเมืองทั้งฟากรัฐบาลและฝ่ายค้านในช่วงปี 2569 ทำให้การเมืองส่วนกลางลื่นไหลสูงแต่ขาดความมั่นคงเชิงหลักการ นโยบายสาธารณะจึงต้องประนีประนอมกับกลุ่มผลประโยชน์เสมอ
 
 </div>
-<figure class="debate-evidence">
-  <a href="https://www.tpchannel.org/program/7348" target="_blank" rel="noopener noreferrer">
-    <img src="/images/no-confidence-session.jpg" alt="ภาพปกถ่ายทอดสดการอภิปรายไม่ไว้วางใจที่รัฐสภา วันที่ 11 ธันวาคม 2569">
-  </a>
-  <figcaption>ภาพปกถ่ายทอดสดการอภิปรายและลงมติ · 11 ธ.ค. 2569 · <a href="https://www.tpchannel.org/program/7348" target="_blank" rel="noopener noreferrer">ที่มา: TPchannel</a></figcaption>
+<figure class="coalition-visual">
+  <img src="/images/coalition-negotiation.svg" alt="ภาพประกอบแนวคิด ผู้แทนจากหลายพรรคหารือและเจรจาข้อตกลงร่วมกัน">
+  <figcaption>ภาพประกอบเชิงแนวคิด ไม่ใช่ภาพเหตุการณ์จริง</figcaption>
 </figure>
 </div>
 
