@@ -295,8 +295,6 @@ style: |
     color: #64748b;
     font-size: 0.75em;
   }
----
-
 
   /* Visual refresh: restrained navy, teal and warm gold */
   :root {
@@ -348,6 +346,8 @@ style: |
   .nav-toc:hover { background: var(--teal); color: #fff !important; }
   footer { color: #8190a0; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+---
+
 <!-- _class: lead -->
 <!-- _paginate: false -->
 
