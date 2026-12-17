@@ -328,6 +328,16 @@ style: |
   .section-title { background: radial-gradient(circle at 84% 18%, rgba(15,118,110,.09), transparent 30%), #f4f7f8; border-left: 0; padding-left: 78px; }
   .section-title::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 9px; background: linear-gradient(180deg, var(--teal), var(--gold)); }
   .section-title h1 { font-size: 2em; max-width: 1000px; }
+  section.intro-roadmap { position: relative; padding: 0 !important; overflow: hidden; background: #10243a; }
+  .roadmap-image { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+  .intro-roadmap .nav-toc { z-index: 8; }
+  .roadmap-hotspot { position: absolute; display: block; z-index: 6; border: 2px solid transparent; border-radius: 16px; background: transparent; transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease; }
+  .roadmap-hotspot-1 { left: 13.5%; top: 75.5%; width: 22.5%; height: 18%; }
+  .roadmap-hotspot-2 { left: 38.3%; top: 75.5%; width: 23.2%; height: 18%; }
+  .roadmap-hotspot-3 { left: 64.2%; top: 75.5%; width: 22.5%; height: 18%; }
+  .roadmap-hotspot:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.86); box-shadow: 0 0 18px rgba(255,255,255,.24); }
+  .roadmap-hotspot:focus-visible { outline: 4px solid #fbbf24; outline-offset: 2px; background: rgba(255,255,255,.16); }
+  .roadmap-hotspot span { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
   .section-badge { background: #e4efed; color: #0f625d; border: 1px solid #c7dfdb; border-radius: 999px; letter-spacing: .06em; font-size: .68em; padding: 6px 15px; }
   .columns, .columns-3 { gap: 16px; }
   .author-grid { gap: 24px; }
@@ -463,14 +473,15 @@ style: |
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: intro-roadmap -->
 
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-<div class="section-badge">INTRODUCTION</div>
+<img class="roadmap-image" src="/images/intro-roadmap.jpg" alt="บทนำ: ความหมายและบทบาทของสถาบันการเมืองส่วนกลางกับการเมืองการปกครองไทย">
 
-# บทนำ
-## ความหมายและบทบาทของสถาบันการเมืองส่วนกลางในระบอบประชาธิปไตย
+<a class="roadmap-hotspot roadmap-hotspot-1" href="#5" aria-label="ไปยัง Page 5: 1.1 ความหมายและขอบเขต"><span>1.1 ความหมายและขอบเขต — ไป Page 5</span></a>
+<a class="roadmap-hotspot roadmap-hotspot-2" href="#6" aria-label="ไปยัง Page 6: 1.2 โครงสร้างองค์ประกอบ"><span>1.2 โครงสร้างองค์ประกอบ — ไป Page 6</span></a>
+<a class="roadmap-hotspot roadmap-hotspot-3" href="#7" aria-label="ไปยัง Page 7: 1.3 ดุลยภาพและการถ่วงดุล"><span>1.3 ดุลยภาพและการถ่วงดุล — ไป Page 7</span></a>
 
 ---
 
