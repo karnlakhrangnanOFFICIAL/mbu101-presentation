@@ -338,6 +338,10 @@ style: |
   .roadmap-hotspot:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.86); box-shadow: 0 0 18px rgba(255,255,255,.24); }
   .roadmap-hotspot:focus-visible { outline: 4px solid #fbbf24; outline-offset: 2px; background: rgba(255,255,255,.16); }
   .roadmap-hotspot span { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  section.chapter-cover { position: relative; padding: 0 !important; overflow: hidden; background: #101923; }
+  .chapter-image { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+  .chapter-cover .nav-toc { z-index: 5; background: rgba(15, 23, 42, .78); color: #fff !important; border-color: rgba(255,255,255,.35); }
+  .chapter-cover .nav-toc:hover { background: #d6a84f; color: #172638 !important; }
   .section-badge { background: #e4efed; color: #0f625d; border: 1px solid #c7dfdb; border-radius: 999px; letter-spacing: .06em; font-size: .68em; padding: 6px 15px; }
   .columns, .columns-3 { gap: 16px; }
   .author-grid { gap: 24px; }
@@ -582,14 +586,11 @@ style: |
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: chapter-cover -->
 
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-<div class="section-badge">PART 1 • PROBLEM STATEMENT</div>
-
-# ส่วนที่ 1
-## สภาพปัญหา / ความเป็นมาและความสำคัญของปัญหา
+<img class="chapter-image" src="/images/part1-cover.jpg" alt="ส่วนที่ 1 สภาพปัญหา">
 
 ---
 
@@ -677,14 +678,11 @@ style: |
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: chapter-cover -->
 
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-<div class="section-badge">PART 2 • THEORETICAL ANALYSIS</div>
-
-# ส่วนที่ 2
-## สาเหตุของปัญหา (วิเคราะห์ตามแนวคิดทฤษฎีทางรัฐศาสตร์)
+<img class="chapter-image" src="/images/part2-cover.jpg" alt="ส่วนที่ 2 สาเหตุของปัญหา วิเคราะห์ตามทฤษฎีทางรัฐศาสตร์">
 
 ---
 
@@ -764,14 +762,11 @@ style: |
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: chapter-cover -->
 
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-<div class="section-badge">PART 3 • IMPACTS</div>
-
-# ส่วนที่ 3
-## ผลกระทบของปัญหา
+<img class="chapter-image" src="/images/part3-cover.jpg" alt="ส่วนที่ 3 ผลกระทบของปัญหา">
 
 ---
 
@@ -835,14 +830,11 @@ style: |
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: chapter-cover -->
 
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-<div class="section-badge">PART 4 • SOLUTIONS & REFORMS</div>
-
-# ส่วนที่ 4
-## แนวทางแก้ไขปัญหา
+<img class="chapter-image" src="/images/part4-cover.jpg" alt="ส่วนที่ 4 แนวทางแก้ไขปัญหา">
 
 ---
 
