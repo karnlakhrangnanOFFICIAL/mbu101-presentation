@@ -10784,19 +10784,623 @@ footer { color: #8b918f; }
 <li data-marpit-fragment="5"><strong>ผลลัพธ์:</strong> เกิดความตึงเครียดเชิงสถาบัน ทำให้การแก้ปัญหาผ่านกติกาปกติทำได้ยากขึ้น</li>
 </ul>
 </div>
-<div class="diagram-wrap">
-<svg width="100%" height="220" viewBox="0 0 340 220">
-  <text x="170" y="22" fill="#0f172a" font-size="13" font-weight="bold" text-anchor="middle">ภาวะไม่สมดุลของอำนาจเชิงสถาบัน</text>
-  <polygon points="170,185 150,208 190,208" fill="#334155" />
-  <line x1="170" y1="60" x2="170" y2="185" stroke="#334155" stroke-width="4" />
-  <line x1="50" y1="115" x2="290" y2="75" stroke="#1d4ed8" stroke-width="4" />
-  <rect x="15" y="125" width="120" height="45" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
-  <text x="75" y="145" fill="#1e3a8a" font-size="11" font-weight="bold" text-anchor="middle">สถาบันจากการเลือกตั้ง</text>
-  <text x="75" y="160" fill="#1e40af" font-size="9.5" text-anchor="middle">(รัฐสภา / คณะรัฐมนตรี)</text>
-  <rect x="205" y="35" width="125" height="45" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
-  <text x="267" y="55" fill="#991b1b" font-size="11" font-weight="bold" text-anchor="middle">กลไกไม่ได้มาจากการเลือกตั้ง</text>
-  <text x="267" y="70" fill="#b91c1c" font-size="9.5" text-anchor="middle">(ราชการ / ศาล / องค์กรอิสระ)</text>
-</svg>
+<div class="diagram-wrap" style="max-width: 600px; margin: 0 auto; padding: 22px; background: radial-gradient(circle at 50% 0%, #f8fafc 0%, #e2e8f0 100%); border-radius: 18px; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.12), inset 0 1px 0 rgba(255,255,255,0.8); font-family: 'Sarabun', 'Noto Sans Thai', -apple-system, sans-serif;">
+  <style>
+    .scale-sway {
+      transform-origin: 220px 112px;
+      animation: gentleTilt 5s ease-in-out infinite;
+    }
+    .pan-keep-level {
+      transform-origin: center top;
+      animation: counterTilt 5s ease-in-out infinite;
+    }
+    @keyframes gentleTilt {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-1.4deg); }
+    }
+    @keyframes counterTilt {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(1.4deg); }
+    }
+  </style>
+  <svg width="100%" viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      
+      <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="145%">
+        <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.16" />
+      </filter>
+      <filter id="metalShadow" x="-10%" y="-10%" width="120%" height="130%">
+        <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.22" />
+      </filter>
+      <filter id="floorBlur" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="3.5" />
+      </filter>
+<pre is="marp-pre" data-auto-scaling="downscale-only"><code>  &lt;!-- เฉดสีโลหะรมดำ/บรอนซ์สำหรับเสาและฐาน --&gt;
+  &lt;linearGradient id=&quot;pillarGrad&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;0%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#1e293b&quot; /&gt;
+    &lt;stop offset=&quot;28%&quot; stop-color=&quot;#64748b&quot; /&gt;
+    &lt;stop offset=&quot;48%&quot; stop-color=&quot;#cbd5e1&quot; /&gt;
+    &lt;stop offset=&quot;72%&quot; stop-color=&quot;#475569&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#0f172a&quot; /&gt;
+  &lt;/linearGradient&gt;
+
+  &lt;linearGradient id=&quot;goldAccent&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;0%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#92400e&quot; /&gt;
+    &lt;stop offset=&quot;35%&quot; stop-color=&quot;#f59e0b&quot; /&gt;
+    &lt;stop offset=&quot;55%&quot; stop-color=&quot;#fef08a&quot; /&gt;
+    &lt;stop offset=&quot;80%&quot; stop-color=&quot;#b45309&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#78350f&quot; /&gt;
+  &lt;/linearGradient&gt;
+
+  &lt;linearGradient id=&quot;beamGrad&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#64748b&quot; /&gt;
+    &lt;stop offset=&quot;30%&quot; stop-color=&quot;#e2e8f0&quot; /&gt;
+    &lt;stop offset=&quot;55%&quot; stop-color=&quot;#475569&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#0f172a&quot; /&gt;
+  &lt;/linearGradient&gt;
+
+  &lt;linearGradient id=&quot;baseStep&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#475569&quot; /&gt;
+    &lt;stop offset=&quot;45%&quot; stop-color=&quot;#1e293b&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#020617&quot; /&gt;
+  &lt;/linearGradient&gt;
+
+  &lt;!-- เฉดสีเฉพาะสำหรับ Democracy Monument --&gt;
+  &lt;linearGradient id=&quot;monumentStone&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;0%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#78716c&quot; /&gt;
+    &lt;stop offset=&quot;25%&quot; stop-color=&quot;#d6d3d1&quot; /&gt;
+    &lt;stop offset=&quot;52%&quot; stop-color=&quot;#fafaf9&quot; /&gt;
+    &lt;stop offset=&quot;80%&quot; stop-color=&quot;#d6d3d1&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#78716c&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentWingLeft&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#78716c&quot; /&gt;
+    &lt;stop offset=&quot;40%&quot; stop-color=&quot;#d6d3d1&quot; /&gt;
+    &lt;stop offset=&quot;78%&quot; stop-color=&quot;#f5f5f4&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#a8a29e&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentWingRight&quot; x1=&quot;100%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#78716c&quot; /&gt;
+    &lt;stop offset=&quot;40%&quot; stop-color=&quot;#d6d3d1&quot; /&gt;
+    &lt;stop offset=&quot;78%&quot; stop-color=&quot;#f5f5f4&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#a8a29e&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentShadowStone&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;0%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#57534e&quot; /&gt;
+    &lt;stop offset=&quot;55%&quot; stop-color=&quot;#a8a29e&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#78716c&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentPedestal&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#e7e5e4&quot; /&gt;
+    &lt;stop offset=&quot;55%&quot; stop-color=&quot;#c7c2ba&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#8c857d&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentReliefBg&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#6b655e&quot; /&gt;
+    &lt;stop offset=&quot;40%&quot; stop-color=&quot;#8c857d&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#57534e&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentCarveLight&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#f5f5f4&quot; /&gt;
+    &lt;stop offset=&quot;45%&quot; stop-color=&quot;#d6d3d1&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#a8a29e&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentCurb&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#57534e&quot; /&gt;
+    &lt;stop offset=&quot;45%&quot; stop-color=&quot;#292524&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#0c0a09&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentLawn&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;0%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#365314&quot; /&gt;
+    &lt;stop offset=&quot;50%&quot; stop-color=&quot;#4d7c0f&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#365314&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;monumentRedDoor&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;0%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#7f1d1d&quot; /&gt;
+    &lt;stop offset=&quot;48%&quot; stop-color=&quot;#dc2626&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#7f1d1d&quot; /&gt;
+  &lt;/linearGradient&gt;
+
+  &lt;!-- เฉดสีจานและป้ายฝั่งซ้าย (น้ำเงิน) --&gt;
+  &lt;linearGradient id=&quot;bluePanBody&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#2563eb&quot; /&gt;
+    &lt;stop offset=&quot;55%&quot; stop-color=&quot;#1d4ed8&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#1e3a8a&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;blueCardBg&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#ffffff&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#dbeafe&quot; /&gt;
+  &lt;/linearGradient&gt;
+
+  &lt;!-- เฉดสีจานและป้ายฝั่งขวา (แดง) --&gt;
+  &lt;linearGradient id=&quot;redPanBody&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#dc2626&quot; /&gt;
+    &lt;stop offset=&quot;55%&quot; stop-color=&quot;#b91c1c&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#7f1d1d&quot; /&gt;
+  &lt;/linearGradient&gt;
+  &lt;linearGradient id=&quot;redCardBg&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+    &lt;stop offset=&quot;0%&quot; stop-color=&quot;#ffffff&quot; /&gt;
+    &lt;stop offset=&quot;100%&quot; stop-color=&quot;#fee2e2&quot; /&gt;
+  &lt;/linearGradient&gt;
+&lt;/defs&gt;
+
+&lt;!-- หัวข้อหลัก --&gt;
+&lt;text x=&quot;220&quot; y=&quot;26&quot; fill=&quot;#0f172a&quot; font-size=&quot;16&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;
+  ภาวะไม่สมดุลของอำนาจเชิงสถาบัน
+&lt;/text&gt;
+&lt;line x1=&quot;120&quot; y1=&quot;36&quot; x2=&quot;320&quot; y2=&quot;36&quot; stroke=&quot;#94a3b8&quot; stroke-width=&quot;1&quot; stroke-dasharray=&quot;3 3&quot; /&gt;
+
+&lt;!-- เงาตกกระทบบนพื้น --&gt;
+&lt;ellipse cx=&quot;220&quot; cy=&quot;274&quot; rx=&quot;115&quot; ry=&quot;8&quot; fill=&quot;#0f172a&quot; opacity=&quot;0.22&quot; filter=&quot;url(#floorBlur)&quot; /&gt;
+
+&lt;!-- Democracy Monument (เสาหลักและฐานตรงกลาง) --&gt;
+&lt;g filter=&quot;url(#metalShadow)&quot;&gt;
+  &lt;!-- ปีกคู่หลัง (วางลึกกว่าและแคบกว่าเพื่อเกิด perspective gap แบบของจริง) --&gt;
+  &lt;g&gt;
+    &lt;!-- ปีกหลังซ้าย --&gt;
+    &lt;polygon points=&quot;185,226 197,86 203,89 198,226&quot; fill=&quot;url(#monumentShadowStone)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.6&quot; /&gt;
+    &lt;polygon points=&quot;203,89 205,90 200,226 198,226&quot; fill=&quot;#57534e&quot; /&gt;
+    &lt;line x1=&quot;189.3&quot; y1=&quot;226&quot; x2=&quot;199&quot; y2=&quot;87&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.7&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;line x1=&quot;193.7&quot; y1=&quot;226&quot; x2=&quot;201&quot; y2=&quot;88&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.7&quot; opacity=&quot;0.6&quot; /&gt;
+    &lt;!-- ฐานปีกหลังซ้าย (เพิ่มขอบกรอบและลายนูนย่อ) --&gt;
+    &lt;rect x=&quot;182&quot; y=&quot;226&quot; width=&quot;18&quot; height=&quot;3&quot; rx=&quot;0.5&quot; fill=&quot;#78716c&quot; /&gt;
+    &lt;line x1=&quot;182.5&quot; y1=&quot;226.4&quot; x2=&quot;199.5&quot; y2=&quot;226.4&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.7&quot; /&gt;
+    &lt;line x1=&quot;182.5&quot; y1=&quot;229&quot; x2=&quot;199.5&quot; y2=&quot;229&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;rect x=&quot;183&quot; y=&quot;229&quot; width=&quot;16&quot; height=&quot;21&quot; fill=&quot;url(#monumentPedestal)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.55&quot; /&gt;
+    &lt;rect x=&quot;185&quot; y=&quot;231.5&quot; width=&quot;12&quot; height=&quot;14.5&quot; fill=&quot;url(#monumentReliefBg)&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.45&quot; /&gt;
+    &lt;path d=&quot;M185.2,245.8 L196.8,245.8 L196.8,231.7&quot; fill=&quot;none&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.6&quot; /&gt;
+    &lt;path d=&quot;M186.5,244.5 L187.2,237.5 L189.2,236 L191.2,237.8 L193,235.6 L195.2,237.5 L196,244.5 Z&quot; fill=&quot;#57534e&quot; opacity=&quot;0.55&quot; /&gt;
+    &lt;path d=&quot;M186.8,244.2 L187.5,237.2 L189.2,235.8 M191.5,237.4 L193,235.4&quot; fill=&quot;none&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.55&quot; /&gt;
+
+    &lt;!-- ปีกหลังขวา --&gt;
+    &lt;polygon points=&quot;255,226 243,86 237,89 242,226&quot; fill=&quot;url(#monumentShadowStone)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.6&quot; /&gt;
+    &lt;polygon points=&quot;237,89 235,90 240,226 242,226&quot; fill=&quot;#57534e&quot; /&gt;
+    &lt;line x1=&quot;250.7&quot; y1=&quot;226&quot; x2=&quot;241&quot; y2=&quot;87&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.7&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;line x1=&quot;246.3&quot; y1=&quot;226&quot; x2=&quot;239&quot; y2=&quot;88&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.7&quot; opacity=&quot;0.6&quot; /&gt;
+    &lt;!-- ฐานปีกหลังขวา (เพิ่มขอบกรอบและลายนูนย่อ) --&gt;
+    &lt;rect x=&quot;240&quot; y=&quot;226&quot; width=&quot;18&quot; height=&quot;3&quot; rx=&quot;0.5&quot; fill=&quot;#78716c&quot; /&gt;
+    &lt;line x1=&quot;240.5&quot; y1=&quot;226.4&quot; x2=&quot;257.5&quot; y2=&quot;226.4&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.7&quot; /&gt;
+    &lt;line x1=&quot;240.5&quot; y1=&quot;229&quot; x2=&quot;257.5&quot; y2=&quot;229&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;rect x=&quot;241&quot; y=&quot;229&quot; width=&quot;16&quot; height=&quot;21&quot; fill=&quot;url(#monumentPedestal)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.55&quot; /&gt;
+    &lt;rect x=&quot;243&quot; y=&quot;231.5&quot; width=&quot;12&quot; height=&quot;14.5&quot; fill=&quot;url(#monumentReliefBg)&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.45&quot; /&gt;
+    &lt;path d=&quot;M243.2,245.8 L254.8,245.8 L254.8,231.7&quot; fill=&quot;none&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.6&quot; /&gt;
+    &lt;path d=&quot;M253.5,244.5 L252.8,237.5 L250.8,236 L248.8,237.8 L247,235.6 L244.8,237.5 L244,244.5 Z&quot; fill=&quot;#57534e&quot; opacity=&quot;0.55&quot; /&gt;
+    &lt;path d=&quot;M253.2,244.2 L252.5,237.2 L250.8,235.8 M248.5,237.4 L247,235.4&quot; fill=&quot;none&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.55&quot; /&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ปีกคู่หน้า (สูงเด่น เอียงสอบเข้าด้านในพร้อมร่องแนวตั้ง) --&gt;
+  &lt;g&gt;
+    &lt;!-- ปีกหน้าซ้าย --&gt;
+    &lt;polygon points=&quot;161,222 182,54 191,58 182,222&quot; fill=&quot;url(#monumentWingLeft)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.7&quot; /&gt;
+    &lt;polygon points=&quot;191,58 193.5,59 184.5,222 182,222&quot; fill=&quot;#64748b&quot; opacity=&quot;0.88&quot; /&gt;
+    &lt;line x1=&quot;166.2&quot; y1=&quot;222&quot; x2=&quot;184.2&quot; y2=&quot;55&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.45&quot; /&gt;
+    &lt;line x1=&quot;171.5&quot; y1=&quot;222&quot; x2=&quot;186.5&quot; y2=&quot;56&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.9&quot; opacity=&quot;0.7&quot; /&gt;
+    &lt;line x1=&quot;176.8&quot; y1=&quot;222&quot; x2=&quot;188.8&quot; y2=&quot;57&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.5&quot; /&gt;
+    &lt;line x1=&quot;182&quot; y1=&quot;54&quot; x2=&quot;191&quot; y2=&quot;58&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.9&quot; opacity=&quot;0.85&quot; /&gt;
+
+    &lt;!-- ฐานปีกหน้าซ้ายและงานปูนปั้นนูนต่ำ (คมชัดหลายชั้น) --&gt;
+    &lt;g&gt;
+      &lt;!-- คิ้วบัวบนขั้นบันได --&gt;
+      &lt;rect x=&quot;156.5&quot; y=&quot;220.6&quot; width=&quot;30&quot; height=&quot;1.5&quot; rx=&quot;0.4&quot; fill=&quot;#78716c&quot; /&gt;
+      &lt;line x1=&quot;157&quot; y1=&quot;221&quot; x2=&quot;186&quot; y2=&quot;221&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.85&quot; /&gt;
+      &lt;rect x=&quot;157.5&quot; y=&quot;222&quot; width=&quot;28&quot; height=&quot;2.8&quot; rx=&quot;0.5&quot; fill=&quot;#57534e&quot; /&gt;
+      &lt;line x1=&quot;158&quot; y1=&quot;224.8&quot; x2=&quot;185&quot; y2=&quot;224.8&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.8&quot; /&gt;
+
+      &lt;!-- ตัวฐานและเสาขอบซ้าย–ขวา --&gt;
+      &lt;rect x=&quot;159&quot; y=&quot;224.8&quot; width=&quot;26&quot; height=&quot;22.4&quot; fill=&quot;url(#monumentPedestal)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.6&quot; /&gt;
+      &lt;line x1=&quot;159.7&quot; y1=&quot;225.3&quot; x2=&quot;159.7&quot; y2=&quot;246.7&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;line x1=&quot;184.3&quot; y1=&quot;225.3&quot; x2=&quot;184.3&quot; y2=&quot;246.7&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.65&quot; /&gt;
+
+      &lt;!-- ฐานล่างขั้นบันได --&gt;
+      &lt;rect x=&quot;158&quot; y=&quot;247&quot; width=&quot;28&quot; height=&quot;5&quot; rx=&quot;0.6&quot; fill=&quot;#78716c&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.45&quot; /&gt;
+      &lt;line x1=&quot;158.5&quot; y1=&quot;247.4&quot; x2=&quot;185.5&quot; y2=&quot;247.4&quot; stroke=&quot;#f5f5f4&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;line x1=&quot;158.5&quot; y1=&quot;249.6&quot; x2=&quot;185.5&quot; y2=&quot;249.6&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.55&quot; /&gt;
+
+      &lt;!-- เบ้ากรอบสี่เหลี่ยมลึกสำหรับปูนปั้น --&gt;
+      &lt;rect x=&quot;160.8&quot; y=&quot;226.8&quot; width=&quot;22.4&quot; height=&quot;18.2&quot; rx=&quot;0.4&quot; fill=&quot;url(#monumentReliefBg)&quot; /&gt;
+      &lt;path d=&quot;M160.8,245 L160.8,226.8 L183.2,226.8&quot; fill=&quot;none&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.85&quot; /&gt;
+      &lt;path d=&quot;M160.8,245 L183.2,245 L183.2,226.8&quot; fill=&quot;none&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.65&quot; opacity=&quot;0.85&quot; /&gt;
+      &lt;rect x=&quot;161.6&quot; y=&quot;227.6&quot; width=&quot;20.8&quot; height=&quot;16.6&quot; fill=&quot;none&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.35&quot; opacity=&quot;0.75&quot; /&gt;
+
+      &lt;!-- ลายฟันปลาบนกรอบบนและเส้นริ้วพื้นหลัง --&gt;
+      &lt;line x1=&quot;162.0&quot; y1=&quot;228.2&quot; x2=&quot;182.0&quot; y2=&quot;228.2&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.85&quot; stroke-dasharray=&quot;1.1 1.2&quot; opacity=&quot;0.65&quot; /&gt;
+      &lt;line x1=&quot;162.0&quot; y1=&quot;230.6&quot; x2=&quot;182.0&quot; y2=&quot;230.6&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.25&quot; opacity=&quot;0.25&quot; /&gt;
+      &lt;line x1=&quot;162.0&quot; y1=&quot;235.2&quot; x2=&quot;182.0&quot; y2=&quot;235.2&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.28&quot; opacity=&quot;0.35&quot; /&gt;
+
+      &lt;!-- คันธง/หอกแนวทแยงด้านหลัง --&gt;
+      &lt;g stroke-linecap=&quot;round&quot;&gt;
+        &lt;path d=&quot;M166.4,239.0 L168.7,229.1 M173.7,238.5 L175.9,228.7 M180.4,239.0 L182.1,230.0&quot; fill=&quot;none&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.65&quot; /&gt;
+        &lt;path d=&quot;M166.1,238.7 L168.4,228.8 M173.4,238.2 L175.6,228.4 M180.1,238.7 L181.8,229.7&quot; fill=&quot;none&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.55&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- ชั้นเงาแกะสลักใต้รูปปั้น (Undercut Shadow) --&gt;
+      &lt;g transform=&quot;translate(0.45, 0.45)&quot; fill=&quot;#292524&quot; opacity=&quot;0.72&quot;&gt;
+        &lt;circle cx=&quot;164.6&quot; cy=&quot;232.1&quot; r=&quot;1.38&quot; /&gt;
+        &lt;path d=&quot;M162.8,234.0 Q164.7,233.6 166.4,234.2 L166.9,237.4 L165.8,237.6 L166.4,242.6 L164.9,242.6 L164.5,238.8 L163.8,242.6 L162.3,242.6 L163.1,237.4 Z&quot; /&gt;
+        &lt;circle cx=&quot;171.6&quot; cy=&quot;231.0&quot; r=&quot;1.48&quot; /&gt;
+        &lt;path d=&quot;M169.4,233.2 Q171.7,232.6 173.8,233.3 L174.4,237.3 L173.2,237.5 L173.6,242.6 L172.0,242.6 L171.5,238.3 L170.7,242.6 L169.2,242.6 L169.8,237.2 Z&quot; /&gt;
+        &lt;circle cx=&quot;178.4&quot; cy=&quot;232.0&quot; r=&quot;1.38&quot; /&gt;
+        &lt;path d=&quot;M176.5,234.0 Q178.5,233.5 180.3,234.2 L180.8,237.2 L179.6,237.4 L180.2,242.6 L178.6,242.6 L178.2,238.7 L177.5,242.6 L176.1,242.6 L176.8,237.3 Z&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- ชั้นรูปปั้นนูนต่ำ 3 บุคคล (ทรงทหาร/ความสามัคคี) --&gt;
+      &lt;g fill=&quot;url(#monumentCarveLight)&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.28&quot;&gt;
+        &lt;circle cx=&quot;164.6&quot; cy=&quot;232.1&quot; r=&quot;1.38&quot; /&gt;
+        &lt;path d=&quot;M162.8,234.0 Q164.7,233.6 166.4,234.2 L166.9,237.4 L165.8,237.6 L166.4,242.6 L164.9,242.6 L164.5,238.8 L163.8,242.6 L162.3,242.6 L163.1,237.4 Z&quot; /&gt;
+        &lt;circle cx=&quot;171.6&quot; cy=&quot;231.0&quot; r=&quot;1.48&quot; /&gt;
+        &lt;path d=&quot;M169.4,233.2 Q171.7,232.6 173.8,233.3 L174.4,237.3 L173.2,237.5 L173.6,242.6 L172.0,242.6 L171.5,238.3 L170.7,242.6 L169.2,242.6 L169.8,237.2 Z&quot; /&gt;
+        &lt;circle cx=&quot;178.4&quot; cy=&quot;232.0&quot; r=&quot;1.38&quot; /&gt;
+        &lt;path d=&quot;M176.5,234.0 Q178.5,233.5 180.3,234.2 L180.8,237.2 L179.6,237.4 L180.2,242.6 L178.6,242.6 L178.2,238.7 L177.5,242.6 L176.1,242.6 L176.8,237.3 Z&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- เส้นแกะรายละเอียดภายใน (หมวก เข็มขัด สายสะพาย จีบผ้า) --&gt;
+      &lt;g fill=&quot;none&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.38&quot;&gt;
+        &lt;path d=&quot;M163.2,231.8 L166.0,231.9 M163.1,237.1 L165.8,237.1 M163.7,234.1 L165.4,237.1&quot; /&gt;
+        &lt;path d=&quot;M170.1,230.8 L173.1,230.9 M169.8,236.7 L173.2,236.7 M170.4,233.3 L172.6,236.7 M171.5,233.3 L171.5,238.3&quot; /&gt;
+        &lt;path d=&quot;M177.0,231.7 L179.8,231.8 M176.8,237.0 L179.6,237.0 M177.5,234.0 L179.2,237.0&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- เส้นสันรับแสงบนสุดของรูปปั้น --&gt;
+      &lt;g fill=&quot;none&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.45&quot; stroke-linecap=&quot;round&quot; opacity=&quot;0.9&quot;&gt;
+        &lt;path d=&quot;M163.5,231.3 Q164.5,230.6 165.4,231.2 M162.9,234.1 Q164.2,233.7 165.3,234.0&quot; /&gt;
+        &lt;path d=&quot;M170.3,230.1 Q171.5,229.3 172.5,230.0 M169.5,233.3 Q171.0,232.7 172.4,233.0&quot; /&gt;
+        &lt;path d=&quot;M177.2,231.2 Q178.2,230.5 179.2,231.1 M176.6,234.0 Q177.9,233.6 179.1,233.9&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- ฐานยืนแนวราบใต้รูปปั้น --&gt;
+      &lt;rect x=&quot;161.6&quot; y=&quot;242.6&quot; width=&quot;20.8&quot; height=&quot;1.6&quot; fill=&quot;#57534e&quot; /&gt;
+      &lt;line x1=&quot;161.6&quot; y1=&quot;242.6&quot; x2=&quot;182.4&quot; y2=&quot;242.6&quot; stroke=&quot;#f5f5f4&quot; stroke-width=&quot;0.42&quot; opacity=&quot;0.8&quot; /&gt;
+    &lt;/g&gt;
+
+    &lt;!-- ปีกหน้าขวา --&gt;
+    &lt;polygon points=&quot;279,222 258,54 249,58 258,222&quot; fill=&quot;url(#monumentWingRight)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.7&quot; /&gt;
+    &lt;polygon points=&quot;249,58 246.5,59 255.5,222 258,222&quot; fill=&quot;#64748b&quot; opacity=&quot;0.88&quot; /&gt;
+    &lt;line x1=&quot;273.8&quot; y1=&quot;222&quot; x2=&quot;255.8&quot; y2=&quot;55&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.45&quot; /&gt;
+    &lt;line x1=&quot;268.5&quot; y1=&quot;222&quot; x2=&quot;253.5&quot; y2=&quot;56&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.9&quot; opacity=&quot;0.7&quot; /&gt;
+    &lt;line x1=&quot;263.2&quot; y1=&quot;222&quot; x2=&quot;251.2&quot; y2=&quot;57&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.5&quot; /&gt;
+    &lt;line x1=&quot;258&quot; y1=&quot;54&quot; x2=&quot;249&quot; y2=&quot;58&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.9&quot; opacity=&quot;0.85&quot; /&gt;
+
+    &lt;!-- ฐานปีกหน้าขวาและงานปูนปั้นนูนต่ำ (คมชัดหลายชั้น) --&gt;
+    &lt;g&gt;
+      &lt;!-- คิ้วบัวบนขั้นบันได --&gt;
+      &lt;rect x=&quot;253.5&quot; y=&quot;220.6&quot; width=&quot;30&quot; height=&quot;1.5&quot; rx=&quot;0.4&quot; fill=&quot;#78716c&quot; /&gt;
+      &lt;line x1=&quot;254&quot; y1=&quot;221&quot; x2=&quot;283&quot; y2=&quot;221&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.85&quot; /&gt;
+      &lt;rect x=&quot;254.5&quot; y=&quot;222&quot; width=&quot;28&quot; height=&quot;2.8&quot; rx=&quot;0.5&quot; fill=&quot;#57534e&quot; /&gt;
+      &lt;line x1=&quot;255&quot; y1=&quot;224.8&quot; x2=&quot;282&quot; y2=&quot;224.8&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.8&quot; /&gt;
+
+      &lt;!-- ตัวฐานและเสาขอบซ้าย–ขวา --&gt;
+      &lt;rect x=&quot;255&quot; y=&quot;224.8&quot; width=&quot;26&quot; height=&quot;22.4&quot; fill=&quot;url(#monumentPedestal)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.6&quot; /&gt;
+      &lt;line x1=&quot;255.7&quot; y1=&quot;225.3&quot; x2=&quot;255.7&quot; y2=&quot;246.7&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;line x1=&quot;280.3&quot; y1=&quot;225.3&quot; x2=&quot;280.3&quot; y2=&quot;246.7&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.65&quot; /&gt;
+
+      &lt;!-- ฐานล่างขั้นบันได --&gt;
+      &lt;rect x=&quot;254&quot; y=&quot;247&quot; width=&quot;28&quot; height=&quot;5&quot; rx=&quot;0.6&quot; fill=&quot;#78716c&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.45&quot; /&gt;
+      &lt;line x1=&quot;254.5&quot; y1=&quot;247.4&quot; x2=&quot;281.5&quot; y2=&quot;247.4&quot; stroke=&quot;#f5f5f4&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;line x1=&quot;254.5&quot; y1=&quot;249.6&quot; x2=&quot;281.5&quot; y2=&quot;249.6&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.55&quot; /&gt;
+
+      &lt;!-- เบ้ากรอบสี่เหลี่ยมลึกสำหรับปูนปั้น --&gt;
+      &lt;rect x=&quot;256.8&quot; y=&quot;226.8&quot; width=&quot;22.4&quot; height=&quot;18.2&quot; rx=&quot;0.4&quot; fill=&quot;url(#monumentReliefBg)&quot; /&gt;
+      &lt;path d=&quot;M256.8,245 L256.8,226.8 L279.2,226.8&quot; fill=&quot;none&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.85&quot; /&gt;
+      &lt;path d=&quot;M256.8,245 L279.2,245 L279.2,226.8&quot; fill=&quot;none&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.65&quot; opacity=&quot;0.85&quot; /&gt;
+      &lt;rect x=&quot;257.6&quot; y=&quot;227.6&quot; width=&quot;20.8&quot; height=&quot;16.6&quot; fill=&quot;none&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.35&quot; opacity=&quot;0.75&quot; /&gt;
+
+      &lt;!-- ลายฟันปลาบนกรอบบนและเส้นรัศมีสลักพื้นหลัง --&gt;
+      &lt;line x1=&quot;258.0&quot; y1=&quot;228.2&quot; x2=&quot;278.0&quot; y2=&quot;228.2&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.85&quot; stroke-dasharray=&quot;1.1 1.2&quot; opacity=&quot;0.65&quot; /&gt;
+      &lt;g fill=&quot;none&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.32&quot; opacity=&quot;0.38&quot;&gt;
+        &lt;path d=&quot;M268.0,235.8 L268.0,228.9 M268.0,235.8 L263.6,229.9 M268.0,235.8 L272.4,229.9&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- คันเสา/รวงข้าวด้านหลัง --&gt;
+      &lt;g stroke-linecap=&quot;round&quot;&gt;
+        &lt;path d=&quot;M272.5,242.6 L273.9,229.5&quot; fill=&quot;none&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.65&quot; /&gt;
+        &lt;path d=&quot;M272.2,242.6 L273.6,229.2&quot; fill=&quot;none&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.55&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- ชั้นเงาแกะสลักใต้รูปปั้น (Undercut Shadow) --&gt;
+      &lt;g transform=&quot;translate(0.45, 0.45)&quot; fill=&quot;#292524&quot; opacity=&quot;0.72&quot;&gt;
+        &lt;circle cx=&quot;261.6&quot; cy=&quot;232.2&quot; r=&quot;1.38&quot; /&gt;
+        &lt;path d=&quot;M259.9,234.3 Q261.7,233.6 263.5,234.2 L264.1,238.2 L263.4,242.6 L259.9,242.6 L260.4,238.1 L258.9,236.5 L259.8,235.6 L260.5,236.3 Z&quot; /&gt;
+        &lt;circle cx=&quot;268.4&quot; cy=&quot;230.9&quot; r=&quot;1.48&quot; /&gt;
+        &lt;circle cx=&quot;264.6&quot; cy=&quot;232.8&quot; r=&quot;1.0&quot; /&gt;
+        &lt;path d=&quot;M266.3,233.1 Q268.4,232.5 270.6,233.2 L271.2,237.8 L270.6,242.6 L266.4,242.6 L266.8,237.8 L265.2,235.6 L266.0,234.8 Z&quot; /&gt;
+        &lt;circle cx=&quot;275.4&quot; cy=&quot;232.0&quot; r=&quot;1.38&quot; /&gt;
+        &lt;path d=&quot;M273.6,234.0 Q275.4,233.4 277.3,234.1 L277.9,238.2 L277.1,242.6 L273.7,242.6 L274.2,238.1 Z&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- ชั้นรูปปั้นนูนต่ำ 3 บุคคล (ทรงพลเมือง/ความอุดมสมบูรณ์) --&gt;
+      &lt;g fill=&quot;url(#monumentCarveLight)&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.28&quot;&gt;
+        &lt;circle cx=&quot;261.6&quot; cy=&quot;232.2&quot; r=&quot;1.38&quot; /&gt;
+        &lt;path d=&quot;M259.9,234.3 Q261.7,233.6 263.5,234.2 L264.1,238.2 L263.4,242.6 L259.9,242.6 L260.4,238.1 L258.9,236.5 L259.8,235.6 L260.5,236.3 Z&quot; /&gt;
+        &lt;circle cx=&quot;268.4&quot; cy=&quot;230.9&quot; r=&quot;1.48&quot; /&gt;
+        &lt;circle cx=&quot;264.6&quot; cy=&quot;232.8&quot; r=&quot;1.0&quot; /&gt;
+        &lt;path d=&quot;M266.3,233.1 Q268.4,232.5 270.6,233.2 L271.2,237.8 L270.6,242.6 L266.4,242.6 L266.8,237.8 L265.2,235.6 L266.0,234.8 Z&quot; /&gt;
+        &lt;circle cx=&quot;275.4&quot; cy=&quot;232.0&quot; r=&quot;1.38&quot; /&gt;
+        &lt;path d=&quot;M273.6,234.0 Q275.4,233.4 277.3,234.1 L277.9,238.2 L277.1,242.6 L273.7,242.6 L274.2,238.1 Z&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- เส้นแกะรายละเอียดภายใน (ผ้าคาดเอว จีบผ้านุ่ง ตราในมือ) --&gt;
+      &lt;g fill=&quot;none&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.38&quot;&gt;
+        &lt;path d=&quot;M260.4,237.5 L263.7,237.5 M261.8,237.5 L261.5,242.6 M262.8,237.5 L262.7,242.6&quot; /&gt;
+        &lt;path d=&quot;M266.8,237.0 L270.8,237.0 M267.9,233.3 L267.7,242.6 M269.4,233.4 L269.6,242.6 M264.1,232.8 L265.1,232.8&quot; /&gt;
+        &lt;path d=&quot;M274.2,237.4 L277.5,237.4 M275.3,237.4 L275.1,242.6 M276.4,237.4 L276.3,242.6&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- เส้นสันรับแสงบนสุดของรูปปั้น --&gt;
+      &lt;g fill=&quot;none&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.45&quot; stroke-linecap=&quot;round&quot; opacity=&quot;0.9&quot;&gt;
+        &lt;path d=&quot;M260.5,231.4 Q261.5,230.7 262.4,231.3 M260.0,234.3 Q261.2,233.7 262.4,234.0&quot; /&gt;
+        &lt;path d=&quot;M267.2,230.0 Q268.3,229.2 269.3,229.9 M263.9,232.2 Q264.6,231.7 265.3,232.2 M266.5,233.2 Q267.9,232.6 269.3,232.9&quot; /&gt;
+        &lt;path d=&quot;M274.3,231.2 Q275.3,230.5 276.3,231.1 M273.8,234.0 Q275.0,233.5 276.2,233.9&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- ฐานยืนแนวราบใต้รูปปั้น --&gt;
+      &lt;rect x=&quot;257.6&quot; y=&quot;242.6&quot; width=&quot;20.8&quot; height=&quot;1.6&quot; fill=&quot;#57534e&quot; /&gt;
+      &lt;line x1=&quot;257.6&quot; y1=&quot;242.6&quot; x2=&quot;278.4&quot; y2=&quot;242.6&quot; stroke=&quot;#f5f5f4&quot; stroke-width=&quot;0.42&quot; opacity=&quot;0.8&quot; /&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ลานวงกลมขั้นบันได แนวหญ้า และปืนใหญ่รอบฐาน --&gt;
+  &lt;path d=&quot;M148,262 Q148,255 168,254 L272,254 Q292,255 292,262 L292,264 L148,264 Z&quot; fill=&quot;url(#monumentStone)&quot; stroke=&quot;#78716c&quot; stroke-width=&quot;0.5&quot; /&gt;
+  &lt;rect x=&quot;174&quot; y=&quot;246&quot; width=&quot;92&quot; height=&quot;8&quot; rx=&quot;1&quot; fill=&quot;url(#monumentStone)&quot; stroke=&quot;#78716c&quot; stroke-width=&quot;0.5&quot; /&gt;
+
+  &lt;!-- ป้อมปราการกลางทรงหกเหลี่ยมพร้อมโดม เส้นสลักคมชัด และประตูสีแดง --&gt;
+  &lt;g&gt;
+    &lt;!-- ฐานรองป้อม (เพิ่มแนวสันมุมและรอยต่อหิน) --&gt;
+    &lt;rect x=&quot;197&quot; y=&quot;238&quot; width=&quot;46&quot; height=&quot;8&quot; rx=&quot;0.8&quot; fill=&quot;url(#monumentPedestal)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.55&quot; /&gt;
+    &lt;line x1=&quot;197.5&quot; y1=&quot;238.5&quot; x2=&quot;242.5&quot; y2=&quot;238.5&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.7&quot; /&gt;
+    &lt;line x1=&quot;197.5&quot; y1=&quot;242.0&quot; x2=&quot;242.5&quot; y2=&quot;242.0&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.55&quot; /&gt;
+    &lt;line x1=&quot;209.0&quot; y1=&quot;238.2&quot; x2=&quot;209.0&quot; y2=&quot;245.8&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.6&quot; /&gt;
+    &lt;line x1=&quot;231.0&quot; y1=&quot;238.2&quot; x2=&quot;231.0&quot; y2=&quot;245.8&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;199&quot; y=&quot;235&quot; width=&quot;42&quot; height=&quot;3.5&quot; rx=&quot;0.5&quot; fill=&quot;#78716c&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.4&quot; /&gt;
+    &lt;line x1=&quot;199.5&quot; y1=&quot;235.4&quot; x2=&quot;240.5&quot; y2=&quot;235.4&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.75&quot; /&gt;
+    &lt;line x1=&quot;199.5&quot; y1=&quot;238.3&quot; x2=&quot;240.5&quot; y2=&quot;238.3&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.65&quot; /&gt;
+
+    &lt;!-- ตัวป้อม 3 ด้าน (ซ้าย-หน้า-ขวา) พร้อมเส้นสลักร่องและเสาเหลี่ยม --&gt;
+    &lt;rect x=&quot;202&quot; y=&quot;180&quot; width=&quot;9&quot; height=&quot;55&quot; fill=&quot;#a8a29e&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.45&quot; /&gt;
+    &lt;rect x=&quot;211&quot; y=&quot;180&quot; width=&quot;18&quot; height=&quot;55&quot; fill=&quot;url(#monumentStone)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.45&quot; /&gt;
+    &lt;rect x=&quot;229&quot; y=&quot;180&quot; width=&quot;9&quot; height=&quot;55&quot; fill=&quot;#968f87&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.45&quot; /&gt;
+
+    &lt;!-- สันเหลี่ยมมุมป้อมรับแสง–เงา --&gt;
+    &lt;line x1=&quot;202.5&quot; y1=&quot;180.5&quot; x2=&quot;202.5&quot; y2=&quot;234.5&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.55&quot; /&gt;
+    &lt;line x1=&quot;210.7&quot; y1=&quot;180.5&quot; x2=&quot;210.7&quot; y2=&quot;234.5&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;line x1=&quot;211.5&quot; y1=&quot;180.5&quot; x2=&quot;211.5&quot; y2=&quot;234.5&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.78&quot; /&gt;
+    &lt;line x1=&quot;228.5&quot; y1=&quot;180.5&quot; x2=&quot;228.5&quot; y2=&quot;234.5&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.6&quot; /&gt;
+    &lt;line x1=&quot;229.4&quot; y1=&quot;180.5&quot; x2=&quot;229.4&quot; y2=&quot;234.5&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.45&quot; /&gt;
+    &lt;line x1=&quot;237.5&quot; y1=&quot;180.5&quot; x2=&quot;237.5&quot; y2=&quot;234.5&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.7&quot; /&gt;
+
+    &lt;!-- กรอบช่องสลักแนวตั้งด้านซ้ายของป้อมกลาง --&gt;
+    &lt;rect x=&quot;203.7&quot; y=&quot;184.5&quot; width=&quot;5.6&quot; height=&quot;44.5&quot; fill=&quot;#8c857d&quot; opacity=&quot;0.45&quot; /&gt;
+    &lt;path d=&quot;M203.7,229 L203.7,184.5 L209.3,184.5&quot; fill=&quot;none&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.8&quot; /&gt;
+    &lt;path d=&quot;M203.7,229 L209.3,229 L209.3,184.5&quot; fill=&quot;none&quot; stroke=&quot;#f5f5f4&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;g fill=&quot;none&quot;&gt;
+      &lt;line x1=&quot;205.5&quot; y1=&quot;186.2&quot; x2=&quot;205.5&quot; y2=&quot;227.2&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.75&quot; /&gt;
+      &lt;line x1=&quot;205.9&quot; y1=&quot;186.2&quot; x2=&quot;205.9&quot; y2=&quot;227.2&quot; stroke=&quot;#f5f5f4&quot; stroke-width=&quot;0.35&quot; opacity=&quot;0.65&quot; /&gt;
+      &lt;line x1=&quot;207.4&quot; y1=&quot;186.2&quot; x2=&quot;207.4&quot; y2=&quot;227.2&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.75&quot; /&gt;
+      &lt;line x1=&quot;207.8&quot; y1=&quot;186.2&quot; x2=&quot;207.8&quot; y2=&quot;227.2&quot; stroke=&quot;#f5f5f4&quot; stroke-width=&quot;0.35&quot; opacity=&quot;0.65&quot; /&gt;
+      &lt;!-- เส้นคาดแนวนอนแบบ Art Deco ด้านซ้าย --&gt;
+      &lt;path d=&quot;M202.2,191 L210.8,191 M202.2,198 L210.8,198 M202.2,221 L210.8,221 M202.2,227 L210.8,227&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.75&quot; /&gt;
+      &lt;path d=&quot;M202.2,191.5 L210.8,191.5 M202.2,198.5 L210.8,198.5 M202.2,221.5 L210.8,221.5&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.32&quot; opacity=&quot;0.5&quot; /&gt;
+    &lt;/g&gt;
+
+    &lt;!-- กรอบช่องสลักแนวตั้งด้านขวาของป้อมกลาง --&gt;
+    &lt;rect x=&quot;230.7&quot; y=&quot;184.5&quot; width=&quot;5.6&quot; height=&quot;44.5&quot; fill=&quot;#78716c&quot; opacity=&quot;0.45&quot; /&gt;
+    &lt;path d=&quot;M230.7,229 L230.7,184.5 L236.3,184.5&quot; fill=&quot;none&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.8&quot; /&gt;
+    &lt;path d=&quot;M230.7,229 L236.3,229 L236.3,184.5&quot; fill=&quot;none&quot; stroke=&quot;#f5f5f4&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.55&quot; /&gt;
+    &lt;g fill=&quot;none&quot;&gt;
+      &lt;line x1=&quot;232.5&quot; y1=&quot;186.2&quot; x2=&quot;232.5&quot; y2=&quot;227.2&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.75&quot; /&gt;
+      &lt;line x1=&quot;232.9&quot; y1=&quot;186.2&quot; x2=&quot;232.9&quot; y2=&quot;227.2&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.35&quot; opacity=&quot;0.55&quot; /&gt;
+      &lt;line x1=&quot;234.4&quot; y1=&quot;186.2&quot; x2=&quot;234.4&quot; y2=&quot;227.2&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.75&quot; /&gt;
+      &lt;line x1=&quot;234.8&quot; y1=&quot;186.2&quot; x2=&quot;234.8&quot; y2=&quot;227.2&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.35&quot; opacity=&quot;0.55&quot; /&gt;
+      &lt;!-- เส้นคาดแนวนอนแบบ Art Deco ด้านขวา --&gt;
+      &lt;path d=&quot;M229.2,191 L237.8,191 M229.2,198 L237.8,198 M229.2,221 L237.8,221 M229.2,227 L237.8,227&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.75&quot; /&gt;
+      &lt;path d=&quot;M229.2,191.5 L237.8,191.5 M229.2,198.5 L237.8,198.5 M229.2,221.5 L237.8,221.5&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.32&quot; opacity=&quot;0.45&quot; /&gt;
+    &lt;/g&gt;
+
+    &lt;!-- แผ่นป้ายสลักร่องและตราสัญลักษณ์เหนือซุ้มประตู --&gt;
+    &lt;g&gt;
+      &lt;rect x=&quot;212.8&quot; y=&quot;182.2&quot; width=&quot;14.4&quot; height=&quot;13.2&quot; fill=&quot;url(#monumentReliefBg)&quot; opacity=&quot;0.5&quot; /&gt;
+      &lt;path d=&quot;M212.8,195.4 L212.8,182.2 L227.2,182.2&quot; fill=&quot;none&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.85&quot; /&gt;
+      &lt;path d=&quot;M212.8,195.4 L227.2,195.4 L227.2,182.2&quot; fill=&quot;none&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.8&quot; /&gt;
+      &lt;line x1=&quot;213.6&quot; y1=&quot;184.4&quot; x2=&quot;226.4&quot; y2=&quot;184.4&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;line x1=&quot;213.6&quot; y1=&quot;193.3&quot; x2=&quot;226.4&quot; y2=&quot;193.3&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;!-- เส้นเซาะร่องแนวตั้งขนาบตราตรงกลาง --&gt;
+      &lt;g fill=&quot;none&quot;&gt;
+        &lt;path d=&quot;M214.8,184.4 L214.8,193.3 M216.6,184.4 L216.6,193.3 M223.4,184.4 L223.4,193.3 M225.2,184.4 L225.2,193.3&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.5&quot; opacity=&quot;0.75&quot; /&gt;
+        &lt;path d=&quot;M215.2,184.4 L215.2,193.3 M217.0,184.4 L217.0,193.3 M223.8,184.4 L223.8,193.3 M225.6,184.4 L225.6,193.3&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.32&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;/g&gt;
+      &lt;!-- ตรานูนรูปข้าวหลามตัดตรงกลาง --&gt;
+      &lt;polygon points=&quot;220.3,185.9 222.5,189.1 220.3,192.3 218.1,189.1&quot; fill=&quot;#292524&quot; opacity=&quot;0.65&quot; /&gt;
+      &lt;polygon points=&quot;220,185.6 222.2,188.8 220,192.0 217.8,188.8&quot; fill=&quot;url(#monumentCarveLight)&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.35&quot; /&gt;
+      &lt;circle cx=&quot;220&quot; cy=&quot;188.8&quot; r=&quot;0.85&quot; fill=&quot;#78716c&quot; /&gt;
+      &lt;line x1=&quot;218.5&quot; y1=&quot;188.2&quot; x2=&quot;220&quot; y2=&quot;186.0&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.38&quot; opacity=&quot;0.85&quot; /&gt;
+    &lt;/g&gt;
+
+    &lt;!-- ซุ้มประตูสีแดงและกรอบบานลูกฟักละเอียด --&gt;
+    &lt;g&gt;
+      &lt;!-- ทับหลังไล่ขั้น --&gt;
+      &lt;rect x=&quot;211.4&quot; y=&quot;197.2&quot; width=&quot;17.2&quot; height=&quot;1.8&quot; rx=&quot;0.4&quot; fill=&quot;#57534e&quot; /&gt;
+      &lt;line x1=&quot;211.8&quot; y1=&quot;197.5&quot; x2=&quot;228.2&quot; y2=&quot;197.5&quot; stroke=&quot;#e7e5e4&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;rect x=&quot;212.2&quot; y=&quot;199.0&quot; width=&quot;15.6&quot; height=&quot;2.2&quot; rx=&quot;0.3&quot; fill=&quot;#44403c&quot; /&gt;
+      &lt;line x1=&quot;212.4&quot; y1=&quot;201.2&quot; x2=&quot;227.6&quot; y2=&quot;201.2&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.6&quot; /&gt;
+
+      &lt;!-- เสาซุ้มประตูและร่องสลัก --&gt;
+      &lt;rect x=&quot;213.4&quot; y=&quot;201.2&quot; width=&quot;13.2&quot; height=&quot;33.8&quot; fill=&quot;#d6d3d1&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.5&quot; /&gt;
+      &lt;line x1=&quot;214.4&quot; y1=&quot;201.7&quot; x2=&quot;214.4&quot; y2=&quot;234.5&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.75&quot; /&gt;
+      &lt;line x1=&quot;225.6&quot; y1=&quot;201.7&quot; x2=&quot;225.6&quot; y2=&quot;234.5&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.75&quot; /&gt;
+
+      &lt;!-- บานประตูคู่สีแดงและลูกฟัก 6 ช่อง --&gt;
+      &lt;rect x=&quot;215.5&quot; y=&quot;203&quot; width=&quot;9&quot; height=&quot;32&quot; fill=&quot;url(#monumentRedDoor)&quot; stroke=&quot;#450a0a&quot; stroke-width=&quot;0.45&quot; /&gt;
+      &lt;g fill=&quot;#7f1d1d&quot; fill-opacity=&quot;0.35&quot; stroke=&quot;#450a0a&quot; stroke-width=&quot;0.35&quot;&gt;
+        &lt;rect x=&quot;216.3&quot; y=&quot;204.5&quot; width=&quot;2.9&quot; height=&quot;7.8&quot; rx=&quot;0.2&quot; /&gt;
+        &lt;rect x=&quot;220.8&quot; y=&quot;204.5&quot; width=&quot;2.9&quot; height=&quot;7.8&quot; rx=&quot;0.2&quot; /&gt;
+        &lt;rect x=&quot;216.3&quot; y=&quot;213.9&quot; width=&quot;2.9&quot; height=&quot;9.0&quot; rx=&quot;0.2&quot; /&gt;
+        &lt;rect x=&quot;220.8&quot; y=&quot;213.9&quot; width=&quot;2.9&quot; height=&quot;9.0&quot; rx=&quot;0.2&quot; /&gt;
+        &lt;rect x=&quot;216.3&quot; y=&quot;224.5&quot; width=&quot;2.9&quot; height=&quot;8.5&quot; rx=&quot;0.2&quot; /&gt;
+        &lt;rect x=&quot;220.8&quot; y=&quot;224.5&quot; width=&quot;2.9&quot; height=&quot;8.5&quot; rx=&quot;0.2&quot; /&gt;
+      &lt;/g&gt;
+      &lt;g fill=&quot;none&quot; stroke=&quot;#fca5a5&quot; stroke-width=&quot;0.28&quot; opacity=&quot;0.35&quot;&gt;
+        &lt;path d=&quot;M216.4,212.2 L219.1,212.2 L219.1,204.6 M220.9,212.2 L223.6,212.2 L223.6,204.6&quot; /&gt;
+        &lt;path d=&quot;M216.4,222.8 L219.1,222.8 L219.1,214.0 M220.9,222.8 L223.6,222.8 L223.6,214.0&quot; /&gt;
+        &lt;path d=&quot;M216.4,232.9 L219.1,232.9 L219.1,224.6 M220.9,232.9 L223.6,232.9 L223.6,224.6&quot; /&gt;
+      &lt;/g&gt;
+
+      &lt;!-- ร่องกลางประตูและแป้นมือจับทองเหลือง --&gt;
+      &lt;line x1=&quot;220&quot; y1=&quot;203&quot; x2=&quot;220&quot; y2=&quot;235&quot; stroke=&quot;#450a0a&quot; stroke-width=&quot;0.65&quot; /&gt;
+      &lt;line x1=&quot;220.4&quot; y1=&quot;203.2&quot; x2=&quot;220.4&quot; y2=&quot;234.8&quot; stroke=&quot;#ef4444&quot; stroke-width=&quot;0.3&quot; opacity=&quot;0.55&quot; /&gt;
+      &lt;rect x=&quot;218.75&quot; y=&quot;217.5&quot; width=&quot;0.85&quot; height=&quot;2.3&quot; rx=&quot;0.2&quot; fill=&quot;#b45309&quot; stroke=&quot;#450a0a&quot; stroke-width=&quot;0.18&quot; /&gt;
+      &lt;rect x=&quot;220.4&quot; y=&quot;217.5&quot; width=&quot;0.85&quot; height=&quot;2.3&quot; rx=&quot;0.2&quot; fill=&quot;#b45309&quot; stroke=&quot;#450a0a&quot; stroke-width=&quot;0.18&quot; /&gt;
+      &lt;circle cx=&quot;219.18&quot; cy=&quot;218.65&quot; r=&quot;0.62&quot; fill=&quot;#fde047&quot; stroke=&quot;#78350f&quot; stroke-width=&quot;0.2&quot; /&gt;
+      &lt;circle cx=&quot;220.82&quot; cy=&quot;218.65&quot; r=&quot;0.62&quot; fill=&quot;#fde047&quot; stroke=&quot;#78350f&quot; stroke-width=&quot;0.2&quot; /&gt;
+      &lt;!-- ธรณีประตูหิน --&gt;
+      &lt;rect x=&quot;212.8&quot; y=&quot;234.3&quot; width=&quot;14.4&quot; height=&quot;1.0&quot; fill=&quot;#a8a29e&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.25&quot; /&gt;
+    &lt;/g&gt;
+
+    &lt;!-- บัวบนฟันปลาและหลังคาโดมป้อมพร้อมเส้นร่องโค้ง --&gt;
+    &lt;rect x=&quot;199.5&quot; y=&quot;175.8&quot; width=&quot;41&quot; height=&quot;2.2&quot; rx=&quot;0.4&quot; fill=&quot;#57534e&quot; /&gt;
+    &lt;line x1=&quot;200&quot; y1=&quot;176.1&quot; x2=&quot;240&quot; y2=&quot;176.1&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.45&quot; opacity=&quot;0.7&quot; /&gt;
+    &lt;rect x=&quot;200.6&quot; y=&quot;178.0&quot; width=&quot;38.8&quot; height=&quot;2.2&quot; rx=&quot;0.3&quot; fill=&quot;#78716c&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.35&quot; /&gt;
+    &lt;line x1=&quot;201.8&quot; y1=&quot;179.0&quot; x2=&quot;238.2&quot; y2=&quot;179.0&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;1.25&quot; stroke-dasharray=&quot;1.3 1.5&quot; /&gt;
+    &lt;line x1=&quot;200.8&quot; y1=&quot;180.3&quot; x2=&quot;239.2&quot; y2=&quot;180.3&quot; stroke=&quot;#292524&quot; stroke-width=&quot;0.65&quot; opacity=&quot;0.8&quot; /&gt;
+
+    &lt;path d=&quot;M202,175.8 Q203,157 220,153 Q237,157 238,175.8 Z&quot; fill=&quot;url(#monumentStone)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.6&quot; /&gt;
+    &lt;!-- เส้นร่องสันแนวตั้งและเส้นคาดโค้งบนโดม --&gt;
+    &lt;g fill=&quot;none&quot;&gt;
+      &lt;path d=&quot;M206.5,175.8 Q208,159 220,153 M212.2,175.8 Q213.4,160.5 220,153 M227.8,175.8 Q226.6,160.5 220,153 M233.5,175.8 Q232,159 220,153&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.65&quot; /&gt;
+      &lt;path d=&quot;M207.0,175.8 Q208.5,159.3 220,153.2 M212.7,175.8 Q213.9,160.8 220,153.2 M227.3,175.8 Q226.1,160.8 220,153.2 M233.0,175.8 Q231.5,159.3 220,153.2&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.6&quot; /&gt;
+      &lt;line x1=&quot;220&quot; y1=&quot;153.2&quot; x2=&quot;220&quot; y2=&quot;175.6&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.7&quot; opacity=&quot;0.7&quot; /&gt;
+      &lt;path d=&quot;M202.3,173.3 Q220,171.6 237.7,173.3 M204.2,167.2 Q220,165.6 235.8,167.2 M207.8,161.4 Q220,160.2 232.2,161.4&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.38&quot; opacity=&quot;0.5&quot; /&gt;
+      &lt;path d=&quot;M202.3,173.7 Q220,172.0 237.7,173.7&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.32&quot; opacity=&quot;0.55&quot; /&gt;
+    &lt;/g&gt;
+
+    &lt;!-- แท่นรับพานแว่นฟ้า --&gt;
+    &lt;rect x=&quot;212&quot; y=&quot;149&quot; width=&quot;16&quot; height=&quot;5&quot; rx=&quot;0.6&quot; fill=&quot;#78716c&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.4&quot; /&gt;
+    &lt;line x1=&quot;212.5&quot; y1=&quot;149.4&quot; x2=&quot;227.5&quot; y2=&quot;149.4&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.42&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;line x1=&quot;215.5&quot; y1=&quot;149.4&quot; x2=&quot;215.5&quot; y2=&quot;153.6&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;line x1=&quot;220.0&quot; y1=&quot;149.4&quot; x2=&quot;220.0&quot; y2=&quot;153.6&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.55&quot; /&gt;
+    &lt;line x1=&quot;224.5&quot; y1=&quot;149.4&quot; x2=&quot;224.5&quot; y2=&quot;153.6&quot; stroke=&quot;#44403c&quot; stroke-width=&quot;0.4&quot; opacity=&quot;0.65&quot; /&gt;
+    &lt;rect x=&quot;214&quot; y=&quot;146&quot; width=&quot;12&quot; height=&quot;3.5&quot; rx=&quot;0.5&quot; fill=&quot;url(#monumentStone)&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.4&quot; /&gt;
+    &lt;line x1=&quot;214.4&quot; y1=&quot;146.4&quot; x2=&quot;225.6&quot; y2=&quot;146.4&quot; stroke=&quot;#fafaf9&quot; stroke-width=&quot;0.35&quot; opacity=&quot;0.7&quot; /&gt;
+  &lt;/g&gt;
+
+  &lt;!-- พานแว่นฟ้า 2 ชั้นและคัมภีร์รัฐธรรมนูญสีทอง --&gt;
+  &lt;g&gt;
+    &lt;rect x=&quot;213&quot; y=&quot;144&quot; width=&quot;14&quot; height=&quot;2.2&quot; rx=&quot;0.5&quot; fill=&quot;url(#goldAccent)&quot; stroke=&quot;#78350f&quot; stroke-width=&quot;0.35&quot; /&gt;
+    &lt;path d=&quot;M209,140 L231,140 L226,144 L214,144 Z&quot; fill=&quot;url(#goldAccent)&quot; stroke=&quot;#78350f&quot; stroke-width=&quot;0.35&quot; /&gt;
+    &lt;rect x=&quot;217&quot; y=&quot;136&quot; width=&quot;6&quot; height=&quot;4&quot; fill=&quot;url(#goldAccent)&quot; /&gt;
+    &lt;rect x=&quot;215.5&quot; y=&quot;137.4&quot; width=&quot;9&quot; height=&quot;1.4&quot; rx=&quot;0.4&quot; fill=&quot;#b45309&quot; /&gt;
+    &lt;path d=&quot;M206,130 L234,130 L224,136 L216,136 Z&quot; fill=&quot;url(#goldAccent)&quot; stroke=&quot;#78350f&quot; stroke-width=&quot;0.4&quot; /&gt;
+    &lt;line x1=&quot;206&quot; y1=&quot;130&quot; x2=&quot;234&quot; y2=&quot;130&quot; stroke=&quot;#fef9c3&quot; stroke-width=&quot;0.75&quot; opacity=&quot;0.85&quot; /&gt;
+    &lt;!-- สมุดรัฐธรรมนูญ (แตะขอบล่างของจุดหมุนคานที่ y = 123 พอดี) --&gt;
+    &lt;rect x=&quot;209.5&quot; y=&quot;123&quot; width=&quot;21&quot; height=&quot;7&quot; rx=&quot;1&quot; fill=&quot;url(#goldAccent)&quot; stroke=&quot;#92400e&quot; stroke-width=&quot;0.6&quot; /&gt;
+    &lt;line x1=&quot;210&quot; y1=&quot;126.5&quot; x2=&quot;230&quot; y2=&quot;126.5&quot; stroke=&quot;#92400e&quot; stroke-width=&quot;0.55&quot; /&gt;
+    &lt;line x1=&quot;210.5&quot; y1=&quot;124.2&quot; x2=&quot;229.5&quot; y2=&quot;124.2&quot; stroke=&quot;#fef9c3&quot; stroke-width=&quot;0.55&quot; opacity=&quot;0.8&quot; /&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ขอบวงเวียนรอบนอก แถบหญ้า และบันไดหน้าป้อม --&gt;
+  &lt;path d=&quot;M128,274 Q128,265 152,263 L288,263 Q312,265 312,274 L312,277 L128,277 Z&quot; fill=&quot;url(#monumentCurb)&quot; /&gt;
+  &lt;path d=&quot;M134,264 Q220,257 306,264 L306,267 Q220,260 134,267 Z&quot; fill=&quot;url(#monumentLawn)&quot; /&gt;
+  &lt;!-- บันไดขึ้นป้อมกลาง --&gt;
+  &lt;rect x=&quot;204&quot; y=&quot;250&quot; width=&quot;32&quot; height=&quot;4&quot; rx=&quot;0.5&quot; fill=&quot;#e7e5e4&quot; stroke=&quot;#78716c&quot; stroke-width=&quot;0.4&quot; /&gt;
+  &lt;rect x=&quot;208&quot; y=&quot;247&quot; width=&quot;24&quot; height=&quot;3.2&quot; rx=&quot;0.5&quot; fill=&quot;#d6d3d1&quot; stroke=&quot;#78716c&quot; stroke-width=&quot;0.4&quot; /&gt;
+  &lt;rect x=&quot;211&quot; y=&quot;244&quot; width=&quot;18&quot; height=&quot;3&quot; rx=&quot;0.4&quot; fill=&quot;#c7c2ba&quot; stroke=&quot;#78716c&quot; stroke-width=&quot;0.4&quot; /&gt;
+
+  &lt;!-- โซ่และแนวปืนใหญ่รอบฐาน 14 จุด --&gt;
+  &lt;path d=&quot;M138,263 Q144,266 150,264 Q156,267 162,265 Q168,268 174,265.8 Q180,268.5 186,266.4 Q192,269 198,266.8 Q204,269.2 210,267 M230,267 Q236,269.2 242,266.8 Q248,269 254,266.4 Q260,268.5 266,265.8 Q272,268 278,265 Q284,267 290,264 Q296,266 302,263&quot; fill=&quot;none&quot; stroke=&quot;#1e293b&quot; stroke-width=&quot;0.7&quot; opacity=&quot;0.85&quot; /&gt;
+  &lt;g fill=&quot;#1c1917&quot; stroke=&quot;#57534e&quot; stroke-width=&quot;0.35&quot;&gt;
+    &lt;rect x=&quot;136.8&quot; y=&quot;261.5&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;148.8&quot; y=&quot;262.5&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;160.8&quot; y=&quot;263.5&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;172.8&quot; y=&quot;264.3&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;184.8&quot; y=&quot;264.9&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;196.8&quot; y=&quot;265.3&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;208.8&quot; y=&quot;265.5&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;228.8&quot; y=&quot;265.5&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;240.8&quot; y=&quot;265.3&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;252.8&quot; y=&quot;264.9&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;264.8&quot; y=&quot;264.3&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;276.8&quot; y=&quot;263.5&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;288.8&quot; y=&quot;262.5&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+    &lt;rect x=&quot;300.8&quot; y=&quot;261.5&quot; width=&quot;2.4&quot; height=&quot;5.5&quot; rx=&quot;0.6&quot; /&gt;
+  &lt;/g&gt;
+&lt;/g&gt;
+
+&lt;!-- หน้าปัดบอกองศาความไม่สมดุล --&gt;
+&lt;g&gt;
+  &lt;path d=&quot;M194,108 A26,26 0 0,0 246,108&quot; fill=&quot;none&quot; stroke=&quot;#94a3b8&quot; stroke-width=&quot;1.5&quot; stroke-dasharray=&quot;2 3&quot; /&gt;
+  &lt;line x1=&quot;220&quot; y1=&quot;128&quot; x2=&quot;220&quot; y2=&quot;134&quot; stroke=&quot;#64748b&quot; stroke-width=&quot;1.5&quot; /&gt;
+&lt;/g&gt;
+
+&lt;!-- กลุ่มคานตาชั่ง + สายแขวน + จาน (ขยับเอียงแบบสมจริง) --&gt;
+&lt;g class=&quot;scale-sway&quot;&gt;
+  &lt;!-- เข็มชี้องศาตรงกลาง --&gt;
+  &lt;polygon points=&quot;220,112 217,112 214,132 220,136 223,112&quot; fill=&quot;url(#goldAccent)&quot; transform=&quot;rotate(-11 220 112)&quot; /&gt;
+
+  &lt;!-- คานตาชั่งหลัก (เอียงฝั่งซ้ายลง) --&gt;
+  &lt;g filter=&quot;url(#metalShadow)&quot;&gt;
+    &lt;path d=&quot;M84,140 Q152,126 220,112 Q288,98 356,84&quot; fill=&quot;none&quot; stroke=&quot;url(#beamGrad)&quot; stroke-width=&quot;9&quot; stroke-linecap=&quot;round&quot; /&gt;
+    &lt;path d=&quot;M84,139 Q152,125 220,111 Q288,97 356,83&quot; fill=&quot;none&quot; stroke=&quot;#f8fafc&quot; stroke-width=&quot;1.5&quot; stroke-linecap=&quot;round&quot; opacity=&quot;0.55&quot; /&gt;
+    &lt;!-- จุดหมุนตรงกลาง --&gt;
+    &lt;circle cx=&quot;220&quot; cy=&quot;112&quot; r=&quot;11&quot; fill=&quot;#1e293b&quot; stroke=&quot;url(#goldAccent)&quot; stroke-width=&quot;2.5&quot; /&gt;
+    &lt;circle cx=&quot;220&quot; cy=&quot;112&quot; r=&quot;4&quot; fill=&quot;url(#goldAccent)&quot; /&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ฝั่งซ้าย: สถาบันจากการเลือกตั้ง (หนักกว่า/ต่ำกว่า) --&gt;
+  &lt;g transform=&quot;translate(84, 140)&quot;&gt;
+    &lt;g class=&quot;pan-keep-level&quot;&gt;
+      &lt;!-- ห่วงยึดปลายคาน --&gt;
+      &lt;circle cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;5&quot; fill=&quot;url(#goldAccent)&quot; stroke=&quot;#1e293b&quot; stroke-width=&quot;1.2&quot; /&gt;
+      &lt;!-- สายโซ่ด้านหลัง --&gt;
+      &lt;line x1=&quot;0&quot; y1=&quot;3&quot; x2=&quot;0&quot; y2=&quot;74&quot; stroke=&quot;#64748b&quot; stroke-width=&quot;1.2&quot; stroke-dasharray=&quot;2 2&quot; opacity=&quot;0.65&quot; /&gt;
+      &lt;!-- สายโซ่ซ้าย-ขวา (ยึดขอบจานจริง) --&gt;
+      &lt;line x1=&quot;0&quot; y1=&quot;3&quot; x2=&quot;-68&quot; y2=&quot;78&quot; stroke=&quot;#475569&quot; stroke-width=&quot;1.8&quot; /&gt;
+      &lt;line x1=&quot;0&quot; y1=&quot;3&quot; x2=&quot;68&quot; y2=&quot;78&quot; stroke=&quot;#475569&quot; stroke-width=&quot;1.8&quot; /&gt;
+
+      &lt;!-- ป้ายข้อมูลที่วางอยู่บนจาน (ขยายใหญ่ขึ้น) --&gt;
+      &lt;g filter=&quot;url(#cardShadow)&quot;&gt;
+        &lt;rect x=&quot;-74&quot; y=&quot;20&quot; width=&quot;148&quot; height=&quot;56&quot; rx=&quot;8&quot; fill=&quot;url(#blueCardBg)&quot; stroke=&quot;#2563eb&quot; stroke-width=&quot;1.8&quot; /&gt;
+        &lt;rect x=&quot;-74&quot; y=&quot;20&quot; width=&quot;6&quot; height=&quot;56&quot; rx=&quot;3&quot; fill=&quot;#1d4ed8&quot; /&gt;
+        &lt;text x=&quot;2&quot; y=&quot;44&quot; fill=&quot;#1e3a8a&quot; font-size=&quot;12.5&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;สถาบันจากการเลือกตั้ง&lt;/text&gt;
+        &lt;text x=&quot;2&quot; y=&quot;63&quot; fill=&quot;#1d4ed8&quot; font-size=&quot;10.8&quot; text-anchor=&quot;middle&quot;&gt;(รัฐสภา / คณะรัฐมนตรี)&lt;/text&gt;
+      &lt;/g&gt;
+
+      &lt;!-- จานรองตาชั่ง 3 มิติ --&gt;
+      &lt;g filter=&quot;url(#metalShadow)&quot;&gt;
+        &lt;ellipse cx=&quot;0&quot; cy=&quot;78&quot; rx=&quot;70&quot; ry=&quot;8&quot; fill=&quot;#1e3a8a&quot; stroke=&quot;#60a5fa&quot; stroke-width=&quot;1&quot; /&gt;
+        &lt;path d=&quot;M-70,78 C-65,100 65,100 70,78 Q0,87 -70,78 Z&quot; fill=&quot;url(#bluePanBody)&quot; /&gt;
+        &lt;path d=&quot;M-54,84 Q0,91 54,84&quot; fill=&quot;none&quot; stroke=&quot;#93c5fd&quot; stroke-width=&quot;1.2&quot; opacity=&quot;0.6&quot; /&gt;
+      &lt;/g&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ฝั่งขวา: กลไกไม่ได้มาจากการเลือกตั้ง (ลอยสูงกว่า) --&gt;
+  &lt;g transform=&quot;translate(356, 84)&quot;&gt;
+    &lt;g class=&quot;pan-keep-level&quot;&gt;
+      &lt;!-- ห่วงยึดปลายคาน --&gt;
+      &lt;circle cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;5&quot; fill=&quot;url(#goldAccent)&quot; stroke=&quot;#1e293b&quot; stroke-width=&quot;1.2&quot; /&gt;
+      &lt;!-- สายโซ่ด้านหลัง --&gt;
+      &lt;line x1=&quot;0&quot; y1=&quot;3&quot; x2=&quot;0&quot; y2=&quot;74&quot; stroke=&quot;#64748b&quot; stroke-width=&quot;1.2&quot; stroke-dasharray=&quot;2 2&quot; opacity=&quot;0.65&quot; /&gt;
+      &lt;!-- สายโซ่ซ้าย-ขวา (ยึดขอบจานจริง) --&gt;
+      &lt;line x1=&quot;0&quot; y1=&quot;3&quot; x2=&quot;-70&quot; y2=&quot;78&quot; stroke=&quot;#475569&quot; stroke-width=&quot;1.8&quot; /&gt;
+      &lt;line x1=&quot;0&quot; y1=&quot;3&quot; x2=&quot;70&quot; y2=&quot;78&quot; stroke=&quot;#475569&quot; stroke-width=&quot;1.8&quot; /&gt;
+
+      &lt;!-- ป้ายข้อมูลที่วางอยู่บนจาน (ขยายใหญ่ขึ้น) --&gt;
+      &lt;g filter=&quot;url(#cardShadow)&quot;&gt;
+        &lt;rect x=&quot;-76&quot; y=&quot;20&quot; width=&quot;152&quot; height=&quot;56&quot; rx=&quot;8&quot; fill=&quot;url(#redCardBg)&quot; stroke=&quot;#dc2626&quot; stroke-width=&quot;1.8&quot; /&gt;
+        &lt;rect x=&quot;70&quot; y=&quot;20&quot; width=&quot;6&quot; height=&quot;56&quot; rx=&quot;3&quot; fill=&quot;#b91c1c&quot; /&gt;
+        &lt;text x=&quot;-2&quot; y=&quot;44&quot; fill=&quot;#7f1d1d&quot; font-size=&quot;11.5&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot;&gt;กลไกไม่ได้มาจากการเลือกตั้ง&lt;/text&gt;
+        &lt;text x=&quot;-2&quot; y=&quot;63&quot; fill=&quot;#b91c1c&quot; font-size=&quot;10.4&quot; text-anchor=&quot;middle&quot;&gt;(ราชการ / ศาล / องค์กรอิสระ)&lt;/text&gt;
+      &lt;/g&gt;
+
+      &lt;!-- จานรองตาชั่ง 3 มิติ --&gt;
+      &lt;g filter=&quot;url(#metalShadow)&quot;&gt;
+        &lt;ellipse cx=&quot;0&quot; cy=&quot;78&quot; rx=&quot;72&quot; ry=&quot;8&quot; fill=&quot;#7f1d1d&quot; stroke=&quot;#f87171&quot; stroke-width=&quot;1&quot; /&gt;
+        &lt;path d=&quot;M-72,78 C-67,100 67,100 72,78 Q0,87 -72,78 Z&quot; fill=&quot;url(#redPanBody)&quot; /&gt;
+        &lt;path d=&quot;M-56,84 Q0,91 56,84&quot; fill=&quot;none&quot; stroke=&quot;#fca5a5&quot; stroke-width=&quot;1.2&quot; opacity=&quot;0.6&quot; /&gt;
+      &lt;/g&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+&lt;/g&gt;
+</code></pre>
+  </svg>
 </div>
 </div>
 </section>
