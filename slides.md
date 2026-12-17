@@ -316,12 +316,14 @@ style: |
   li { padding-left: 3px; }
   li::marker { color: var(--teal); }
   a { color: var(--teal); }
-  .lead { background: linear-gradient(180deg, rgba(8,18,31,.08) 15%, rgba(8,18,31,.05) 44%, rgba(8,18,31,.72) 100%), url("./images/cover.jpg") center center / cover no-repeat; padding: 72px 82px; }
+  .lead { background: #10243a; padding: 72px 82px; }
+  .lead::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(8,18,31,.05) 20%, rgba(8,18,31,.02) 48%, rgba(8,18,31,.72) 100%); pointer-events: none; }
+  .cover-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; pointer-events: none; }
   .lead h1 { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
   .lead h1::after { display: none; }
-  .lead p { position: absolute; left: 82px; bottom: 112px; max-width: 850px; margin: 0; color: #fff; font-size: .92em; line-height: 1.55; text-shadow: 0 2px 10px rgba(0,0,0,.55); }
+  .lead p { position: absolute; left: 82px; bottom: 112px; max-width: 850px; margin: 0; color: #fff; font-size: .92em; line-height: 1.55; text-shadow: 0 2px 10px rgba(0,0,0,.55); z-index: 2; }
   .bg-decor { display: none; }
-  .btn-start { position: absolute; left: 82px; bottom: 46px; margin: 0; background: var(--gold); color: #172638 !important; border-radius: 9px; box-shadow: 0 10px 24px rgba(0,0,0,.28); animation: none; }
+  .btn-start { position: absolute; left: 82px; bottom: 46px; margin: 0; background: var(--gold); color: #172638 !important; border-radius: 9px; box-shadow: 0 10px 24px rgba(0,0,0,.28); animation: none; z-index: 2; }
   .btn-start:hover { background: #e5bd69; }
   .section-title { background: radial-gradient(circle at 84% 18%, rgba(15,118,110,.09), transparent 30%), #f4f7f8; border-left: 0; padding-left: 78px; }
   .section-title::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 9px; background: linear-gradient(180deg, var(--teal), var(--gold)); }
@@ -350,6 +352,8 @@ style: |
 
 <!-- _class: lead -->
 <!-- _paginate: false -->
+
+<img class="cover-photo" src="/images/cover.jpg" alt="ภาพหน้าปกสถาบันการเมืองส่วนกลางกับการเมืองการปกครองไทย">
 
 <svg class="bg-decor" width="380" height="380" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.2">
   <path d="M3 21h18M4 18h16M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2L2 8h20L12 2z"/>
