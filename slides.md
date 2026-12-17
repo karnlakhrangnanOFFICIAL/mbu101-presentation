@@ -168,6 +168,8 @@ style: |
     border-radius: 50%;
     display: block;
   }
+  /* ยกจุดโฟกัสขึ้นเพื่อให้เห็นใบหน้าอดิศักดิ์เต็มขึ้นในภาพโปรไฟล์ */
+  .avatar-adisak { object-position: center 28%; }
   .author-name {
     font-size: 1.18em;
     font-weight: 700;
@@ -397,7 +399,7 @@ style: |
 
 <div class="author-card">
   <div class="avatar-frame">
-    <img src="./images/adisak.jpg" alt="นายอดิศักดิ์ มารัตน์">
+    <img class="avatar-adisak" src="./images/adisak.jpg" alt="นายอดิศักดิ์ มารัตน์">
   </div>
   <div class="author-name">นายอดิศักดิ์ มารัตน์</div>
   <div class="author-id">รหัสนักศึกษา 6710730432007</div>
