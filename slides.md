@@ -907,14 +907,11 @@ style: |
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: chapter-cover -->
 
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-<div class="section-badge">CONCLUSION</div>
-
-# บทสรุป
-## อนาคตของสถาบันการเมืองส่วนกลางในการเมืองไทยร่วมสมัย
+<img class="chapter-image" src="/images/summary-cover.webp" alt="บทสรุป: อนาคตของสถาบันการเมืองส่วนกลางในการเมืองไทยร่วมสมัย">
 
 ---
 
