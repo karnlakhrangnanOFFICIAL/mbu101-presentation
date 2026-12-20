@@ -591,6 +591,46 @@ style: |
 
 ---
 
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/1797751300947.jpg" alt="แผนผังโครงสร้างอำนาจรัฐระดับชาติและการแบ่งอำนาจ 3 ฝ่าย">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/1797751309122.jpg" alt="สี่หน้าที่หลักของสถาบันการเมืองส่วนกลาง">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/1797751317492.jpg" alt="การแบ่งแยกอำนาจระหว่างฝ่ายนิติบัญญัติ ฝ่ายบริหาร และฝ่ายตุลาการ">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/1797751324952.jpg" alt="สถาบันตุลาการและองค์กรอิสระระดับชาติ">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/1797751338546.jpg" alt="โครงข่ายความสัมพันธ์เชิงอำนาจระหว่างสถาบันการเมืองส่วนกลาง">
+
+---
+
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
 ## 1.2 หน้าที่เชิงโครงสร้างของสถาบันการเมืองส่วนกลาง
