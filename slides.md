@@ -427,6 +427,7 @@ style: |
   .box-success { border-top-color: #71968a; }
   .diagram-wrap { border-radius: 16px; }
   .power-balance-figure img { display: block; width: 100%; height: auto; }
+  .topic-1-1-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
   .nav-toc {
     background: rgba(255,253,248,.88);
     color: #526b68 !important;
@@ -583,35 +584,8 @@ style: |
 * **พลวัตในบริบทไทย:** ไม่ได้ทำงานแยกขาดจากกัน แต่ดำรงอยู่ภายใต้ความสัมพันธ์เชิงอำนาจที่ซับซ้อน ทั้งกติกาตามรัฐธรรมนูญ เครือข่ายการเมือง และกลไกรัฐประจำ
 
 </div>
-<div class="diagram-wrap">
-
-<svg width="100%" height="230" viewBox="0 0 360 230">
-  <rect x="95" y="10" width="170" height="42" rx="8" fill="#1d4ed8"/>
-  <text x="180" y="36" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">สถาบันการเมืองส่วนกลาง</text>
-  
-  <line x1="180" y1="52" x2="180" y2="75" stroke="#64748b" stroke-width="2"/>
-  <line x1="55" y1="75" x2="305" y2="75" stroke="#64748b" stroke-width="2"/>
-  <line x1="55" y1="75" x2="55" y2="95" stroke="#64748b" stroke-width="2"/>
-  <line x1="180" y1="75" x2="180" y2="95" stroke="#64748b" stroke-width="2"/>
-  <line x1="305" y1="75" x2="305" y2="95" stroke="#64748b" stroke-width="2"/>
-
-  <rect x="10" y="95" width="90" height="55" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
-  <text x="55" y="118" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">ฝ่ายนิติบัญญัติ</text>
-  <text x="55" y="136" fill="#475569" font-size="10" text-anchor="middle">(รัฐสภา)</text>
-
-  <rect x="135" y="95" width="90" height="55" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
-  <text x="180" y="118" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">ฝ่ายบริหาร</text>
-  <text x="180" y="136" fill="#475569" font-size="10" text-anchor="middle">(ครม. / ราชการ)</text>
-
-  <rect x="260" y="95" width="90" height="55" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
-  <text x="305" y="118" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">ฝ่ายตุลาการ</text>
-  <text x="305" y="136" fill="#475569" font-size="10" text-anchor="middle">(ศาล / องค์กรอิสระ)</text>
-
-  <rect x="35" y="170" width="290" height="45" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
-  <text x="180" y="190" fill="#92400e" font-size="11" font-weight="bold" text-anchor="middle">ทำงานร่วมกันภายใต้บริบทอำนาจจริง</text>
-  <text x="180" y="205" fill="#92400e" font-size="10" text-anchor="middle">กติการัฐธรรมนูญ • เครือข่ายการเมือง • กลไกรัฐประจำ</text>
-</svg>
-
+<div class="diagram-wrap topic-1-1-figure">
+  <img src="./images/topic-1-1.jpg" alt="ภาพประกอบหัวข้อย่อย 1.1: การประชุมในรัฐสภาและความหมายของสถาบันการเมืองส่วนกลาง">
 </div>
 </div>
 
