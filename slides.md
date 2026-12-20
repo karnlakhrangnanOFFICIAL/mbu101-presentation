@@ -524,36 +524,36 @@ style: |
   <a href="#28" class="toc-main">ส่วนที่ 2: สาเหตุของปัญหา (ทฤษฎีรัฐศาสตร์)</a>
   <div class="toc-sub">
     <a href="#29">• 3.1 การออกแบบสถาบันและกติการัฐธรรมนูญ</a>
-    <a href="#30">• 3.2 การกระจุกตัวของอำนาจและระบบอุปถัมภ์</a>
-    <a href="#31">• 3.3 ความอ่อนแอของระบบพรรคการเมือง</a>
-    <a href="#32">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
+    <a href="#38">• 3.2 การกระจุกตัวของอำนาจและระบบอุปถัมภ์</a>
+    <a href="#46">• 3.3 ความอ่อนแอของระบบพรรคการเมือง</a>
+    <a href="#52">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#33" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
+  <a href="#58" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
   <div class="toc-sub">
-    <a href="#34">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
-    <a href="#35">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
-    <a href="#36">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
+    <a href="#59">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
+    <a href="#60">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
+    <a href="#61">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#37" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
+  <a href="#62" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
   <div class="toc-sub">
-    <a href="#38">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
-    <a href="#39">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
-    <a href="#40">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
-    <a href="#41">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
+    <a href="#63">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
+    <a href="#64">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
+    <a href="#65">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
+    <a href="#66">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#42" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
+  <a href="#67" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
   <div class="toc-sub">
-    <a href="#43">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
-    <a href="#44">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
+    <a href="#68">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
+    <a href="#69">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
   </div>
 </div>
 
@@ -815,7 +815,72 @@ style: |
 
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-<img class="chapter-image" src="/images/part2-cover.jpg" alt="ส่วนที่ 2 สาเหตุของปัญหา วิเคราะห์ตามทฤษฎีทางรัฐศาสตร์">
+<img class="chapter-image" src="/images/part-2-background/eddb68a6-5196-4ab0-b8d7-5275fa58253f.webp" alt="ส่วนที่ 2: สาเหตุของปัญหา วิเคราะห์ตามทฤษฎีทางรัฐศาสตร์">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/cb7d987c-f95c-4571-9712-74d1214f2842.webp" alt="หัวข้อย่อย 3.1: การออกแบบสถาบันและกติการัฐธรรมนูญ">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/50bf47c4-f103-4815-a411-7334c6283458.webp" alt="ภาพ 1 ประกอบหัวข้อย่อย 3.1">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/9291c204-9e8b-4284-a903-85e8c9e8cb8d.webp" alt="ภาพ 2 ประกอบหัวข้อย่อย 3.1">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/5e8b63f9-4c55-4aa8-9b6c-6070a264149c.webp" alt="ภาพ 3 ประกอบหัวข้อย่อย 3.1">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/dfc55dab-cb19-492c-ba17-bc6b9c4cc046.webp" alt="ภาพ 4 ประกอบหัวข้อย่อย 3.1">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/846d8091-9674-42a6-945d-044f79b46e46.webp" alt="ภาพ 5 ประกอบหัวข้อย่อย 3.1">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/b2498cca-136f-49cc-8874-6b79da2c4209.webp" alt="ภาพ 6 ประกอบหัวข้อย่อย 3.1">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/cffd737e-7260-4e01-8459-8373f654989e.webp" alt="ภาพ 7 ประกอบหัวข้อย่อย 3.1">
+
 
 ---
 
@@ -843,6 +908,63 @@ style: |
 
 ---
 
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/8c03b131-0637-4dee-b7d2-286b21cdda72.webp" alt="หัวข้อย่อย 3.2: การกระจุกตัวของอำนาจ อิทธิพลระบบราชการและกลุ่มผลประโยชน์">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/ba01ed33-d2bb-40b5-8885-4158486b4721.webp" alt="ภาพ 1 ประกอบหัวข้อย่อย 3.2">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/46c5ec22-74e8-4299-9812-f2aad2a9892f.webp" alt="ภาพ 2 ประกอบหัวข้อย่อย 3.2">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/e9ea78d6-e639-4c63-966e-e2e10f9bbe0f.webp" alt="ภาพ 3 ประกอบหัวข้อย่อย 3.2">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/c46fa107-c254-445e-885d-0dc2e314a9f2.webp" alt="ภาพ 4 ประกอบหัวข้อย่อย 3.2">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/37c31f08-7ae2-4eee-9025-9371c279990b.webp" alt="ภาพ 5 ประกอบหัวข้อย่อย 3.2">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/e10be61a-ae6b-45e1-8b72-fd33a64d82b0.webp" alt="ภาพ 6 ประกอบหัวข้อย่อย 3.2">
+
+
+---
+
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
 ## 3.2 การกระจุกตัวของอำนาจ อิทธิพลระบบราชการ และกลุ่มผลประโยชน์
@@ -850,6 +972,47 @@ style: |
 * **กรอบทฤษฎี:** แนวคิดอามาตยาธิปไตย (Bureaucratic Polity) และ ระบบอุปถัมภ์ (Clientelism)
 * **รากฐานอำนาจแบบรวมศูนย์:** กลไกบริหารราชการส่วนกลาง เครือข่ายบ้านใหญ่ และกลุ่มทุน มีฐานอำนาจฝังรากลึกทั้งทรัพยากรและอิทธิพลต่อการแต่งตั้งหรือตัดสินใจเชิงนโยบาย
 * **ความเสี่ยงต่อผลประโยชน์ทับซ้อน:** เมื่อสถาบันจากการเลือกตั้งต้องพึ่งพาเครือข่ายเหล่านี้เพื่อความมั่นคงทางการเมือง การตัดสินใจจึงเสี่ยงต่อการแทรกแซง ข้อกังขาเรื่องความโปร่งใส การจัดสรรตำแหน่ง และข้อกล่าวหาทุจริตในสภา
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/9527085a-106f-48ef-a1a3-5f67be24a768.webp" alt="หัวข้อย่อย 3.3: ความอ่อนแอของระบบพรรคการเมืองและการเจรจาต่อรอง">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/7ff8a388-c90c-4c9d-9c12-3e8300c04a21.webp" alt="ภาพ 1 ประกอบหัวข้อย่อย 3.3">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/1ddec97f-ac9b-4044-a6ca-e4105ebb281e.webp" alt="ภาพ 2 ประกอบหัวข้อย่อย 3.3">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/a43523c8-3779-48ee-a3c1-e32473d524ca.webp" alt="ภาพ 3 ประกอบหัวข้อย่อย 3.3">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/c9420f29-816d-48d5-b1cc-689b25cf1b88.webp" alt="ภาพ 4 ประกอบหัวข้อย่อย 3.3">
+
 
 ---
 
@@ -871,6 +1034,47 @@ style: |
   <figcaption>ภาพประกอบเชิงแนวคิด ไม่ใช่ภาพเหตุการณ์จริง</figcaption>
 </figure>
 </div>
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/e9c8c7d0-9ad6-4672-bf49-ff30a5a6e84f.webp" alt="หัวข้อย่อย 3.4: วัฒนธรรมทางการเมืองและความขัดแย้งเชิงอุดมการณ์">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/14b92e57-6d17-4d15-ac0b-74efac941915.webp" alt="ภาพ 1 ประกอบหัวข้อย่อย 3.4">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/ef0acb6b-76ac-465f-a565-6883b2fd0830.webp" alt="ภาพ 2 ประกอบหัวข้อย่อย 3.4">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/dddb5937-97d2-4940-8ff1-ecaa626be0f7.webp" alt="ภาพ 3 ประกอบหัวข้อย่อย 3.4">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-background/30961a6e-a85b-48d5-8810-5fdb6436e016.webp" alt="ภาพ 4 ประกอบหัวข้อย่อย 3.4">
+
 
 ---
 
