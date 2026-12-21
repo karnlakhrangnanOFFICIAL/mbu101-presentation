@@ -427,7 +427,7 @@ style: |
   .box-success { border-top-color: #71968a; }
   .diagram-wrap { border-radius: 16px; }
   .power-balance-figure img { display: block; width: 100%; height: auto; }
-  .topic-1-1-figure img, .topic-1-2-figure img, .topic-2-1-figure img, .topic-2-2-figure img, .topic-2-3-figure img, .topic-2-4-figure img, .topic-2-5-figure img, .topic-3-2-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  .topic-1-1-figure img, .topic-1-2-figure img, .topic-2-1-figure img, .topic-2-2-figure img, .topic-2-3-figure img, .topic-2-4-figure img, .topic-2-5-figure img, .topic-3-2-figure img, .topic-3-3-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
   .nav-toc {
     background: rgba(255,253,248,.88);
     color: #526b68 !important;
@@ -526,34 +526,34 @@ style: |
     <a href="#51">• 3.1 การออกแบบสถาบันและกติการัฐธรรมนูญ</a>
     <a href="#62">• 3.2 การกระจุกตัวของอำนาจและระบบอุปถัมภ์</a>
     <a href="#69">• 3.3 ความอ่อนแอของระบบพรรคการเมือง</a>
-    <a href="#75">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
+    <a href="#79">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#81" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
+  <a href="#85" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
   <div class="toc-sub">
-    <a href="#82">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
-    <a href="#83">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
-    <a href="#84">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
+    <a href="#86">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
+    <a href="#87">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
+    <a href="#88">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#85" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
+  <a href="#89" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
   <div class="toc-sub">
-    <a href="#86">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
-    <a href="#87">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
-    <a href="#88">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
-    <a href="#89">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
+    <a href="#90">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
+    <a href="#91">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
+    <a href="#92">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
+    <a href="#93">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#90" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
+  <a href="#94" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
   <div class="toc-sub">
-    <a href="#91">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
-    <a href="#92">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
+    <a href="#95">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
+    <a href="#96">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
   </div>
 </div>
 
@@ -1214,11 +1214,42 @@ style: |
   * การย้ายขั้วหรือปรับเปลี่ยนพันธมิตรทางการเมืองทั้งฟากรัฐบาลและฝ่ายค้านในช่วงปี 2569 ทำให้การเมืองส่วนกลางลื่นไหลสูงแต่ขาดความมั่นคงเชิงหลักการ นโยบายสาธารณะจึงต้องประนีประนอมกับกลุ่มผลประโยชน์เสมอ
 
 </div>
-<figure class="coalition-visual">
-  <img src="/images/coalition-negotiation.svg" alt="ภาพประกอบแนวคิด ผู้แทนจากหลายพรรคหารือและเจรจาข้อตกลงร่วมกัน">
-  <figcaption>ภาพประกอบเชิงแนวคิด ไม่ใช่ภาพเหตุการณ์จริง</figcaption>
-</figure>
+<div class="diagram-wrap topic-3-3-figure">
+  <img src="/images/part-2-topic-3-3/3-3.webp" alt="หัวข้อย่อย 3.3: ความอ่อนแอของระบบพรรคการเมืองและการเจรจาต่อรอง">
 </div>
+</div>
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-topic-3-3/1.webp" alt="ภาพประกอบลำดับ 1 ของหัวข้อย่อย 3.3: สามเสาหลักเพื่อการสร้างพรรคการเมืองที่เข้มแข็งและยั่งยืน">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-topic-3-3/2.webp" alt="ภาพประกอบลำดับ 2 ของหัวข้อย่อย 3.3: เปรียบเทียบพรรคเฉพาะกิจกับสถาบันพรรคการเมือง">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-topic-3-3/3.webp" alt="ภาพประกอบลำดับ 3 ของหัวข้อย่อย 3.3: การย้ายขั้วและจัดตั้งพรรคร่วมรัฐบาลในปี 2569">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-2-topic-3-3/4.webp" alt="ภาพประกอบลำดับ 4 ของหัวข้อย่อย 3.3: ความไม่สมดุลในการกำหนดนโยบายและต่อรองผลประโยชน์">
 
 ---
 
