@@ -427,7 +427,7 @@ style: |
   .box-success { border-top-color: #71968a; }
   .diagram-wrap { border-radius: 16px; }
   .power-balance-figure img { display: block; width: 100%; height: auto; }
-  .topic-1-1-figure img, .topic-1-2-figure img, .topic-2-1-figure img, .topic-2-2-figure img, .topic-2-3-figure img, .topic-2-4-figure img, .topic-2-5-figure img, .topic-3-2-figure img, .topic-3-3-figure img, .topic-4-1-figure img, .topic-4-2-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  .topic-1-1-figure img, .topic-1-2-figure img, .topic-2-1-figure img, .topic-2-2-figure img, .topic-2-3-figure img, .topic-2-4-figure img, .topic-2-5-figure img, .topic-3-2-figure img, .topic-3-3-figure img, .topic-4-1-figure img, .topic-4-2-figure img, .topic-4-3-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
   .nav-toc {
     background: rgba(255,253,248,.88);
     color: #526b68 !important;
@@ -540,20 +540,20 @@ style: |
 </div>
 
 <div class="toc-card">
-  <a href="#96" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
+  <a href="#99" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
   <div class="toc-sub">
-    <a href="#97">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
-    <a href="#98">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
-    <a href="#99">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
-    <a href="#100">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
+    <a href="#100">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
+    <a href="#101">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
+    <a href="#102">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
+    <a href="#103">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#101" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
+  <a href="#104" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
   <div class="toc-sub">
-    <a href="#102">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
-    <a href="#103">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
+    <a href="#105">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
+    <a href="#106">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
   </div>
 </div>
 
@@ -1472,10 +1472,43 @@ style: |
 
 ## 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตยและเสถียรภาพระยะยาว
 
+<div class="columns">
+<div>
+
 * **วิกฤตศรัทธาทางการเมือง (Crisis of Legitimacy):** ประชาชนเห็นซ้ำๆ ว่าการเลือกตั้งและการตั้งรัฐบาลยังวนเวียนอยู่กับเครือข่ายอุปถัมภ์และการต่อรองผลประโยชน์
 * **ความเสี่ยงต่อระบอบประชาธิปไตย:**
   * เกิดความรู้สึกสิ้นหวัง เบื่อหน่าย และการแบ่งขั้วทางความคิดอย่างรุนแรง
   * เปิดช่องให้เกิดกระแสเรียกร้อง "ทางลัดนอกระบบประชาธิปไตย" ซ้ำเติมวงจรความเปราะบาง ทำให้ประชาธิปไตยไม่สามารถลงหลักปักฐานได้อย่างยั่งยืน
+
+</div>
+<div class="diagram-wrap topic-4-3-figure">
+  <img src="/images/part-3-topic-4-3/4-3.webp" alt="หัวข้อย่อย 4.3: ผลกระทบต่อการพัฒนาประชาธิปไตยและเสถียรภาพระยะยาว">
+</div>
+</div>
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-3-topic-4-3/1.webp" alt="ภาพประกอบลำดับ 1 ของหัวข้อย่อย 4.3: ความเปราะบางและรอยร้าวเชิงสถาบันในระบอบประชาธิปไตย">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-3-topic-4-3/2.webp" alt="ภาพประกอบลำดับ 2 ของหัวข้อย่อย 4.3: วิกฤตศรัทธาทางการเมือง">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-3-topic-4-3/3.webp" alt="ภาพประกอบลำดับ 3 ของหัวข้อย่อย 4.3: พลวัตการแบ่งขั้วทางสังคมและการเมือง">
 
 ---
 
