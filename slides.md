@@ -348,6 +348,7 @@ style: |
   .debate-evidence-stack { display: grid; gap: 10px; align-content: center; }
   .debate-evidence { margin: 0; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: 0 8px 22px rgba(16,36,58,.1); }
   .debate-evidence img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+  .debate-evidence svg { display: block; width: 100%; height: auto; }
   .debate-evidence figcaption { margin-top: 8px; color: var(--muted); font-size: .55em; line-height: 1.4; }
   .coalition-visual { margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #f1f5f7; box-shadow: 0 8px 22px rgba(16,36,58,.08); }
   .coalition-visual img { display: block; width: 100%; height: auto; border-radius: 9px; }
@@ -527,34 +528,34 @@ style: |
     <a href="#53">• 3.1 การออกแบบสถาบันและกติการัฐธรรมนูญ</a>
     <a href="#63">• 3.2 การกระจุกตัวของอำนาจและระบบอุปถัมภ์</a>
     <a href="#70">• 3.3 ความอ่อนแอของระบบพรรคการเมือง</a>
-    <a href="#80">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
+    <a href="#75">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#86" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
+  <a href="#85" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
   <div class="toc-sub">
-    <a href="#87">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
-    <a href="#91">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
-    <a href="#96">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
+    <a href="#86">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
+    <a href="#90">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
+    <a href="#95">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#100" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
+  <a href="#99" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
   <div class="toc-sub">
-    <a href="#101">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
-    <a href="#102">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
-    <a href="#103">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
-    <a href="#104">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
+    <a href="#100">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
+    <a href="#101">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
+    <a href="#102">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
+    <a href="#103">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#105" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
+  <a href="#104" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
   <div class="toc-sub">
-    <a href="#106">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
-    <a href="#107">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
+    <a href="#105">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
+    <a href="#106">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
   </div>
 </div>
 
@@ -1278,11 +1279,39 @@ style: |
 
 ---
 
-<!-- _class: chapter-cover -->
-
 <a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-<img class="chapter-image" src="/images/part-2-background/e9c8c7d0-9ad6-4672-bf49-ff30a5a6e84f.webp" alt="หัวข้อย่อย 3.4: วัฒนธรรมทางการเมืองและความขัดแย้งเชิงอุดมการณ์">
+## 3.4 วัฒนธรรมทางการเมืองและความขัดแย้งเชิงอุดมการณ์
+
+<div class="case-study-grid">
+<div>
+
+* **กรอบทฤษฎี:** วัฒนธรรมทางการเมือง (Political Culture)
+* **ค่านิยมที่ปะทะกัน:** วัฒนธรรมไพร่ฟ้าและความคาดหวังต่อผู้อุปถัมภ์ ปะทะกับความตื่นตัวทางสิทธิเสรีภาพและข้อเรียกร้องความโปร่งใส
+* **การเมืองแบบ "แพ้คัดออก" (Zero-Sum Game):** สถาบันส่วนกลางถูกดึงเป็นสมรภูมิความขัดแย้ง แทนที่จะเป็นพื้นที่กลางแก้ปัญหาสังคม
+
+</div>
+<div class="debate-evidence-stack">
+<figure class="debate-evidence">
+  <img src="/images/part-2-background/e9c8c7d0-9ad6-4672-bf49-ff30a5a6e84f.webp" alt="ภาพเปิดหัวข้อ 3.4: วัฒนธรรมทางการเมืองและความขัดแย้งเชิงอุดมการณ์">
+  <figcaption>ภาพเปิดหัวข้อย่อย 3.4</figcaption>
+</figure>
+<figure class="debate-evidence">
+  <svg width="100%" height="225" viewBox="0 0 340 225" role="img" aria-label="วงจรความเปราะบางของสถาบันการเมือง">
+    <text x="170" y="18" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">วงจรความเปราะบางของสถาบันการเมือง</text>
+    <rect x="95" y="30" width="150" height="36" rx="18" fill="#1d4ed8"/><text x="170" y="52" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">1. กติกาเอื้อรัฐบาลผสม</text>
+    <path d="M 245 48 Q 300 48 300 95" fill="none" stroke="#64748b" stroke-width="2"/>
+    <rect x="200" y="95" width="135" height="36" rx="18" fill="#2563eb"/><text x="267" y="117" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">2. ต่อรองโควตา/บ้านใหญ่</text>
+    <path d="M 267 131 Q 267 180 235 180" fill="none" stroke="#64748b" stroke-width="2"/>
+    <rect x="95" y="165" width="150" height="36" rx="18" fill="#dc2626"/><text x="170" y="187" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">3. นโยบายชะงัก/ทุจริต</text>
+    <path d="M 95 183 Q 40 183 40 131" fill="none" stroke="#64748b" stroke-width="2"/>
+    <rect x="5" y="95" width="135" height="36" rx="18" fill="#d97706"/><text x="72" y="117" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">4. วิกฤตศรัทธาประชาชน</text>
+    <path d="M 72 95 Q 72 48 95 48" fill="none" stroke="#64748b" stroke-width="2"/>
+  </svg>
+  <figcaption>วงจรความเปราะบางของสถาบันการเมือง</figcaption>
+</figure>
+</div>
+</div>
 
 ---
 
@@ -1319,48 +1348,9 @@ style: |
 
 ---
 
-<a href="#3" class="nav-toc">☰ สารบัญ</a>
 
-## 3.4 วัฒนธรรมทางการเมืองและความขัดแย้งเชิงอุดมการณ์
+<!-- _class: chapter-cover -->
 
-<div class="columns">
-<div>
-
-* **กรอบทฤษฎี:** วัฒนธรรมทางการเมือง (Political Culture)
-* **ค่านิยมที่ปะทะกัน:** วัฒนธรรมไพร่ฟ้าและความคาดหวังต่อผู้อุปถัมภ์ ปะทะกับความตื่นตัวทางสิทธิเสรีภาพและข้อเรียกร้องความโปร่งใส
-* **การเมืองแบบ "แพ้คัดออก" (Zero-Sum Game):** สถาบันส่วนกลางถูกดึงเป็นสมรภูมิความขัดแย้ง แทนที่จะเป็นพื้นที่กลางแก้ปัญหาสังคม
-
-</div>
-<div class="diagram-wrap">
-
-<svg width="100%" height="225" viewBox="0 0 340 225">
-  <text x="170" y="18" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">วงจรความเปราะบางของสถาบันการเมือง</text>
-  
-  <rect x="95" y="30" width="150" height="36" rx="18" fill="#1d4ed8"/>
-  <text x="170" y="52" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">1. กติกาเอื้อรัฐบาลผสม</text>
-
-  <path d="M 245 48 Q 300 48 300 95" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-  
-  <rect x="200" y="95" width="135" height="36" rx="18" fill="#2563eb"/>
-  <text x="267" y="117" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">2. ต่อรองโควตา/บ้านใหญ่</text>
-
-  <path d="M 267 131 Q 267 180 235 180" fill="none" stroke="#64748b" stroke-width="2"/>
-
-  <rect x="95" y="165" width="150" height="36" rx="18" fill="#dc2626"/>
-  <text x="170" y="187" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">3. นโยบายชะงัก/ทุจริต</text>
-
-  <path d="M 95 183 Q 40 183 40 131" fill="none" stroke="#64748b" stroke-width="2"/>
-
-  <rect x="5" y="95" width="135" height="36" rx="18" fill="#d97706"/>
-  <text x="72" y="117" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">4. วิกฤตศรัทธาประชาชน</text>
-
-  <path d="M 72 95 Q 72 48 95 48" fill="none" stroke="#64748b" stroke-width="2"/>
-</svg>
-
-</div>
-</div>
-
----
 
 <!-- _class: chapter-cover -->
 
