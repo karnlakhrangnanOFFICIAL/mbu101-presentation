@@ -345,6 +345,7 @@ style: |
   .chapter-cover .nav-toc { z-index: 5; background: rgba(15, 23, 42, .78); color: #fff !important; border-color: rgba(255,255,255,.35); }
   .chapter-cover .nav-toc:hover { background: #d6a84f; color: #172638 !important; }
   .case-study-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .8fr); align-items: center; gap: 22px; }
+  .debate-evidence-stack { display: grid; gap: 10px; align-content: center; }
   .debate-evidence { margin: 0; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: 0 8px 22px rgba(16,36,58,.1); }
   .debate-evidence img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
   .debate-evidence figcaption { margin-top: 8px; color: var(--muted); font-size: .55em; line-height: 1.4; }
@@ -1083,12 +1084,18 @@ style: |
 * **กรณีศึกษาปี 2569:** พลวัตของรัฐบาลอนุทินที่เกิดจากการรวมตัวหลายพรรค และศึกอภิปรายไม่ไว้วางใจในเดือนธันวาคม 2569 สะท้อนว่าสมการเสียงในสภามีผลโดยตรงต่อการจัดการความขัดแย้ง
 
 </div>
+<div class="debate-evidence-stack">
 <figure class="debate-evidence">
   <a href="https://www.tpchannel.org/program/7348" target="_blank" rel="noopener noreferrer">
     <img src="/images/no-confidence-session.jpg" alt="ภาพปกถ่ายทอดสดการอภิปรายไม่ไว้วางใจที่รัฐสภา วันที่ 11 ธันวาคม 2569">
   </a>
   <figcaption>ภาพปกถ่ายทอดสดการอภิปรายและลงมติ · 11 ธ.ค. 2569 · <a href="https://www.tpchannel.org/program/7348" target="_blank" rel="noopener noreferrer">ที่มา: TPchannel</a></figcaption>
 </figure>
+<figure class="debate-evidence">
+  <img src="/images/part-2-background/cb7d987c-f95c-4571-9712-74d1214f2842.webp" alt="ภาพหัวข้อย่อย 3.1: การออกแบบสถาบันและกติกาทางรัฐธรรมนูญ">
+  <figcaption>ภาพเปิดหัวข้อย่อย 3.1 · การออกแบบสถาบันและกติการัฐธรรมนูญ</figcaption>
+</figure>
+</div>
 </div>
 
 ---
