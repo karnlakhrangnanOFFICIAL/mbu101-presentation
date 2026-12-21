@@ -427,7 +427,7 @@ style: |
   .box-success { border-top-color: #71968a; }
   .diagram-wrap { border-radius: 16px; }
   .power-balance-figure img { display: block; width: 100%; height: auto; }
-  .topic-1-1-figure img, .topic-1-2-figure img, .topic-2-1-figure img, .topic-2-2-figure img, .topic-2-3-figure img, .topic-2-4-figure img, .topic-2-5-figure img, .topic-3-2-figure img, .topic-3-3-figure img, .topic-4-1-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  .topic-1-1-figure img, .topic-1-2-figure img, .topic-2-1-figure img, .topic-2-2-figure img, .topic-2-3-figure img, .topic-2-4-figure img, .topic-2-5-figure img, .topic-3-2-figure img, .topic-3-3-figure img, .topic-4-1-figure img, .topic-4-2-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
   .nav-toc {
     background: rgba(255,253,248,.88);
     color: #526b68 !important;
@@ -535,25 +535,25 @@ style: |
   <div class="toc-sub">
     <a href="#86">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
     <a href="#90">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
-    <a href="#91">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
+    <a href="#95">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#92" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
+  <a href="#96" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
   <div class="toc-sub">
-    <a href="#93">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
-    <a href="#94">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
-    <a href="#95">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
-    <a href="#96">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
+    <a href="#97">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
+    <a href="#98">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
+    <a href="#99">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
+    <a href="#100">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#97" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
+  <a href="#101" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
   <div class="toc-sub">
-    <a href="#98">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
-    <a href="#99">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
+    <a href="#102">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
+    <a href="#103">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
   </div>
 </div>
 
@@ -1391,9 +1391,12 @@ style: |
 
 ## 4.2 ผลกระทบต่อประสิทธิภาพและความน่าเชื่อถือของกลไกรัฐ
 
+<div class="columns">
+<div>
+
 ความไม่แน่นอนเชิงนโยบาย (Policy Uncertainty) ก่อให้เกิดผลกระทบ 3 ด้าน:
 
-<div class="columns-3" style="margin-top: 15px;">
+<div class="columns-3" style="margin-top: 10px; grid-template-columns: 1fr;">
 <div class="box box-alert">
   <div class="icon-header">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2">
@@ -1424,6 +1427,44 @@ style: |
   <p style="font-size: 0.84em; margin: 0;">การปราบปรามทุจริต เครือข่ายทุนเทา และอาชญากรรมทางเศรษฐกิจขาดความเด็ดขาด บั่นทอนความน่าเชื่อถือของรัฐ</p>
 </div>
 </div>
+
+</div>
+<div class="diagram-wrap topic-4-2-figure">
+  <img src="/images/part-3-topic-4-2/4-2.webp" alt="หัวข้อย่อย 4.2: ผลกระทบต่อประสิทธิภาพและความน่าเชื่อถือของกลไกรัฐส่วนกลาง">
+</div>
+</div>
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-3-topic-4-2/1.webp" alt="ภาพประกอบลำดับ 1 ของหัวข้อย่อย 4.2: ความไม่แน่นอนเชิงนโยบาย">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-3-topic-4-2/2.webp" alt="ภาพประกอบลำดับ 2 ของหัวข้อย่อย 4.2: การชะลอตัวของการลงทุนและดัชนีตลาดทุน">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-3-topic-4-2/3.webp" alt="ภาพประกอบลำดับ 3 ของหัวข้อย่อย 4.2: ภาวะชะงักงันและการตั้งรับในระบบราชการ">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-3-topic-4-2/4.webp" alt="ภาพประกอบลำดับ 4 ของหัวข้อย่อย 4.2: ความท้าทายในการบังคับใช้กฎหมายและปราบปรามทุจริต">
 
 ---
 
