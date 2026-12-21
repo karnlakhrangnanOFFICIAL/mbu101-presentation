@@ -427,7 +427,7 @@ style: |
   .box-success { border-top-color: #71968a; }
   .diagram-wrap { border-radius: 16px; }
   .power-balance-figure img { display: block; width: 100%; height: auto; }
-  .topic-1-1-figure img, .topic-1-2-figure img, .topic-2-1-figure img, .topic-2-2-figure img, .topic-2-3-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  .topic-1-1-figure img, .topic-1-2-figure img, .topic-2-1-figure img, .topic-2-2-figure img, .topic-2-3-figure img, .topic-2-4-figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
   .nav-toc {
     background: rgba(255,253,248,.88);
     color: #526b68 !important;
@@ -516,44 +516,44 @@ style: |
     <a href="#29">• 2.2 ปัญหาสถาบันนิติบัญญัติและพรรคการเมือง</a>
     <a href="#37">• 2.3 ปัญหาสถาบันบริหารส่วนกลาง</a>
     <a href="#44">• 2.4 ปัญหาดุลอำนาจและสถาบันอื่น</a>
-    <a href="#45">• 2.5 ความสำคัญของปัญหาต่อการเมืองร่วมสมัย</a>
+    <a href="#49">• 2.5 ความสำคัญของปัญหาต่อการเมืองร่วมสมัย</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#46" class="toc-main">ส่วนที่ 2: สาเหตุของปัญหา (ทฤษฎีรัฐศาสตร์)</a>
+  <a href="#50" class="toc-main">ส่วนที่ 2: สาเหตุของปัญหา (ทฤษฎีรัฐศาสตร์)</a>
   <div class="toc-sub">
-    <a href="#47">• 3.1 การออกแบบสถาบันและกติการัฐธรรมนูญ</a>
-    <a href="#56">• 3.2 การกระจุกตัวของอำนาจและระบบอุปถัมภ์</a>
-    <a href="#64">• 3.3 ความอ่อนแอของระบบพรรคการเมือง</a>
-    <a href="#70">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
+    <a href="#51">• 3.1 การออกแบบสถาบันและกติการัฐธรรมนูญ</a>
+    <a href="#60">• 3.2 การกระจุกตัวของอำนาจและระบบอุปถัมภ์</a>
+    <a href="#68">• 3.3 ความอ่อนแอของระบบพรรคการเมือง</a>
+    <a href="#74">• 3.4 วัฒนธรรมทางการเมืองและความขัดแย้ง</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#76" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
+  <a href="#80" class="toc-main">ส่วนที่ 3: ผลกระทบของปัญหา</a>
   <div class="toc-sub">
-    <a href="#77">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
-    <a href="#78">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
-    <a href="#79">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
+    <a href="#81">• 4.1 ผลกระทบต่อวิถีชีวิตและคุณภาพชีวิต</a>
+    <a href="#82">• 4.2 ผลกระทบต่อประสิทธิภาพกลไกรัฐ</a>
+    <a href="#83">• 4.3 ผลกระทบต่อการพัฒนาประชาธิปไตย</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#80" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
+  <a href="#84" class="toc-main">ส่วนที่ 4: แนวทางแก้ไขปัญหา</a>
   <div class="toc-sub">
-    <a href="#81">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
-    <a href="#82">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
-    <a href="#83">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
-    <a href="#84">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
+    <a href="#85">• 5.1 ปฏิรูปกติกาและความสัมพันธ์ระหว่างสถาบัน</a>
+    <a href="#86">• 5.2 เสริมความเข้มแข็งรัฐสภา ครม. และพรรค</a>
+    <a href="#87">• 5.3 สร้างสมดุลตรวจสอบและการมีส่วนร่วม</a>
+    <a href="#88">• 5.4 ส่งเสริมวัฒนธรรมประชาธิปไตยและนิติธรรม</a>
   </div>
 </div>
 
 <div class="toc-card">
-  <a href="#85" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
+  <a href="#89" class="toc-main">บทสรุป: อนาคตสถาบันการเมืองส่วนกลาง</a>
   <div class="toc-sub">
-    <a href="#86">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
-    <a href="#87">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
+    <a href="#90">• 6.1 สรุปประเด็นสำคัญจากการวิเคราะห์</a>
+    <a href="#91">• 6.2 ข้อเสนอแนะเชิงยุทธศาสตร์เพื่อความยั่งยืน</a>
   </div>
 </div>
 
@@ -963,10 +963,42 @@ style: |
 * **ผลลัพธ์:** เกิดความตึงเครียดเชิงสถาบัน ทำให้การแก้ปัญหาผ่านกติกาปกติทำได้ยากขึ้น
 
 </div>
-<div class="diagram-wrap power-balance-figure" style="max-width: 600px; margin: 0 auto; padding: 16px;">
-  <img src="./images/power-balance.svg" alt="แผนภาพตาชั่งแสดงภาวะไม่สมดุลระหว่างสถาบันจากการเลือกตั้งกับกลไกที่ไม่ได้มาจากการเลือกตั้ง">
+<div class="diagram-wrap topic-2-4-figure">
+  <img src="/images/part-1-topic-2-4/2-4.webp" alt="หัวข้อย่อย 2.4: การปฏิรูปรัฐธรรมนูญและทิศทางการพัฒนาประชาธิปไตย">
 </div>
 </div>
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-1-topic-2-4/1.webp" alt="ภาพประกอบลำดับ 1 ของหัวข้อย่อย 2.4: โครงสร้างหน่วยงานรัฐ ศาล และองค์กรอิสระ">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-1-topic-2-4/2.webp" alt="ภาพประกอบลำดับ 2 ของหัวข้อย่อย 2.4: คำวินิจฉัยศาลและผลผูกพันทางกฎหมาย">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-1-topic-2-4/3.webp" alt="ภาพประกอบลำดับ 3 ของหัวข้อย่อย 2.4: ดุลอำนาจและกลไกความยุติธรรม">
+
+---
+
+<!-- _class: chapter-cover -->
+
+<a href="#3" class="nav-toc">☰ สารบัญ</a>
+
+<img class="chapter-image" src="/images/part-1-topic-2-4/4.webp" alt="ภาพประกอบลำดับ 4 ของหัวข้อย่อย 2.4: แรงตึงเครียดและจุดปะทะระหว่างสองขั้วทางการเมือง">
 
 ---
 
