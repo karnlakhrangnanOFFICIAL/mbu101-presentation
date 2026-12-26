@@ -847,7 +847,16 @@ background: rgba(164, 96, 85, 0.92);
 </svg>
 <h1 id="%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B9%84%E0%B8%97%E0%B8%A2">สถาบันการเมืองส่วนกลางกับการเมืองการปกครองไทย</h1>
 <p>การวิเคราะห์โครงสร้าง สภาพปัญหา สาเหตุ ผลกระทบ และแนวทางปฏิรูปในบริบทการเมืองร่วมสมัย</p>
-<p><a href="#2" class="btn-start">เริ่มต้นนำเสนอ • คณะผู้จัดทำ ➜</a></p>
+<style>
+.cover-start { position: absolute; right: 112px; bottom: 76px; z-index: 3; display: inline-flex; align-items: center; gap: 12px; padding: 7px 8px 7px 22px; border-radius: 999px; background: linear-gradient(135deg, #f7e3a6, #d4a94f); color: #14283f !important; font-size: 20px; font-weight: 700; line-height: 1; text-decoration: none !important; white-space: nowrap; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.35); animation: coverRing 2s ease-out infinite; transition: transform .2s ease, filter .2s ease; }
+.cover-start span { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #14283f; color: #f7e3a6; transition: transform .2s ease; }
+.cover-start:hover { transform: translateY(-3px); filter: brightness(1.08); }
+.cover-start:hover span { transform: translateX(3px); }
+.cover-start:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+@keyframes coverRing { 0% { box-shadow: 0 6px 18px rgba(0,0,0,.35), 0 0 0 0 rgba(247,227,166,.75); } 75%, 100% { box-shadow: 0 6px 18px rgba(0,0,0,.35), 0 0 0 14px rgba(247,227,166,0); } }
+@media (prefers-reduced-motion: reduce) { .cover-start { animation: none; } }
+</style>
+<a href="#2" class="cover-start" aria-label="เริ่มนำเสนอ ไปหน้าคณะผู้จัดทำ">เริ่มนำเสนอ<span aria-hidden="true">➜</span></a>
 
 <p><a href="#3" class="nav-toc">☰ สารบัญ</a></p>
 <h2 id="%E0%B8%84%E0%B8%93%E0%B8%B0%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3">คณะผู้จัดทำ</h2>
