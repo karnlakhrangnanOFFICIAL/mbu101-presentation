@@ -877,6 +877,7 @@ section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .toc-sub a { font-siz
 
 <!-- \_class: lead -->
 
+<script src="/deck-ux.js" defer></script>
 <img class="cover-photo" src="/images/cover.jpg" alt="ภาพหน้าปกสถาบันการเมืองส่วนกลางกับการเมืองการปกครองไทย" />
 <svg class="bg-decor" width="380" height="380" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.2">
 <path d="M3 21h18M4 18h16M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2L2 8h20L12 2z" />
