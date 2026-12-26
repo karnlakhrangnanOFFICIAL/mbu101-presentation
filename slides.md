@@ -1980,12 +1980,9 @@ background: rgba(164, 96, 85, 0.92);
 </div>
 </div>
 
-<!-- \_class: lead -->
+<!-- \_class: chapter-cover -->
+<!-- \_paginate: false -->
 
 <p><a href="#3" class="nav-toc">☰ สารบัญ</a></p>
-<svg class="bg-decor" width="350" height="350" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.2">
-<circle cx="12" cy="12" r="10" /><path d="M8 14s1.5 2 4 2 4-2 4-2" /><line x1="9" y1="9" x2="9.01" y2="9" /><line x1="15" y1="9" x2="15.01" y2="9" />
-</svg>
-<h1 id="%E0%B8%82%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%9A">ขอบคุณครับ</h1>
-<p><strong>&quot;เมื่อสถาบันการเมืองส่วนกลางโปร่งใส มีเสถียรภาพ และตรวจสอบได้จริง ประชาธิปไตยไทยจึงจะมั่นคงและตอบสนองต่อชีวิตประชาชนได้อย่างแท้จริง&quot;</strong></p>
-<p><a href="#1" class="btn-start">↺ กลับไปหน้าแรก</a></p>
+<img class="chapter-image" src="/images/Gemini_Generated_Image_34bcb16064dd4908.png" alt="ขอบคุณครับ THANK YOU จบการนำเสนอ สถาบันการเมืองส่วนกลางกับการเมืองการปกครองไทย พร้อมภาพผู้จัดทำ" />
+<p><a href="#1" class="btn-start" style="left: 24px; bottom: 14px; padding: 6px 14px; font-size: .6em;">↺ กลับไปหน้าแรก</a></p>
