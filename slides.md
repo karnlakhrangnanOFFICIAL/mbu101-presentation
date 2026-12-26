@@ -837,6 +837,43 @@ background: rgba(85, 125, 117, 0.92);
 .s100-pill.terra {
 background: rgba(164, 96, 85, 0.92);
 }
+/* gov-theme */
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) { background-color:#0f2542 !important; background-image:radial-gradient(circle at 50% 0%, #1d416c 0%, transparent 62%), linear-gradient(160deg,#14315a,#0b1d36) !important; color:#f8f1de !important; box-shadow:none !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap)::before { content:""; position:absolute; inset:10px; border:2px solid #c9a550; border-radius:14px; outline:1px solid rgba(201,165,80,.45); outline-offset:-8px; pointer-events:none; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap)::after { color:#e8cd86 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) h2 { color:#f3d98e !important; font-size:34px !important; line-height:1.3 !important; margin:0 0 18px !important; padding-bottom:10px; border-bottom:2px solid rgba(201,165,80,.55); text-shadow:0 2px 8px rgba(0,0,0,.35); }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) > p { color:#f8f1de !important; font-size:23px !important; margin:0 0 12px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .nav-toc, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .nav-breadcrumb { background:#fbf5e6 !important; border-color:#c9a550 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .nav-toc, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .nav-breadcrumb a { color:#14283f !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .nav-toc { z-index:5; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns:has(> .diagram-wrap), section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .case-study-grid { align-items:center !important; gap:22px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns:has(> .diagram-wrap) > div:first-child:not(.diagram-wrap), section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .case-study-grid > div:first-child { background:#fbf5e6; border-radius:16px; border-left:6px solid #c9a550; padding:16px 22px 16px 14px; box-shadow:0 12px 28px rgba(0,0,0,.3); }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns:has(> .diagram-wrap) li, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .case-study-grid li { color:#14283f !important; font-size:21px !important; line-height:1.55 !important; margin-bottom:8px; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns:has(> .diagram-wrap) li li, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .case-study-grid li li { font-size:18px !important; margin-bottom:2px; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) li strong { color:#7a5610 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) li::marker { color:#a67c1f !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .diagram-wrap, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .debate-evidence { background:#fbf5e6 !important; border:2px solid #c9a550 !important; box-shadow:0 12px 28px rgba(0,0,0,.35) !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .debate-evidence-stack { gap:8px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .debate-evidence { padding:6px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .debate-evidence img, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .debate-evidence > svg { height:195px !important; width:100% !important; aspect-ratio:auto !important; object-fit:contain; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .debate-evidence figcaption { margin-top:2px !important; color:#3c4b5e !important; font-size:12px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .box, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .toc-card, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .author-card, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-card, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-pillar, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-diagram-card, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-col, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .s100-card { background-color:#fbf5e6 !important; background-image:none !important; box-shadow:0 10px 24px rgba(0,0,0,.3) !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .box h3, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .box p, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .author-name { color:#14283f !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .toc-main { color:#14283f !important; font-size:19px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .toc-sub a { color:#2f4057 !important; font-size:15.5px !important; line-height:1.5 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .author-dept { color:#2f4057 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns-3[style] { gap:8px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns:has(> .diagram-wrap) .box { padding:8px 16px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns:has(> .diagram-wrap) .box h3 { font-size:19px !important; margin:0 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns:has(> .diagram-wrap) .box p { font-size:16.5px !important; line-height:1.45 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .columns:has(> .diagram-wrap) .icon-header { margin-bottom:2px !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-bottom-banner, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-flow, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) [class*="banner"] { border:1px solid #c9a550 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .s100-pill { border:1px solid #e8cd86 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-pillar h3, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) [class*="p4-"][class*="title"], section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-col h3, section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .s100-card-title { color:#14283f !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .p4-subtitle { background:#fbf5e6 !important; color:#14283f !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .s100-spacer { min-height:16px !important; flex-shrink:0 !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap)::before { content:"" !important; display:block !important; position:absolute !important; top:10px !important; right:10px !important; bottom:10px !important; left:10px !important; width:auto !important; height:auto !important; background:none !important; }
+section:not(.chapter-cover):not(.lead):not(.intro-roadmap) .toc-sub a { font-size:17px !important; }
 
 <!-- \_class: lead -->
 
